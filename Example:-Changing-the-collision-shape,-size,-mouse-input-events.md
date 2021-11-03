@@ -19,7 +19,9 @@ star.body.setCircle(100, -100 + star.body.halfHeight, -100 + star.body.halfWidth
 Center the circle
 
 https://phaser.discourse.group/t/circular-collider-using-setcircle-is-not-centred-properly/8263/3
-------------
+
+---
+
 ```
 .setInteractive is to get pointer input events. Change the shape/ hit area like this:
 
