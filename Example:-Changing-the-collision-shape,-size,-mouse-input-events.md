@@ -2,7 +2,7 @@ All collision examples:
 
 http://labs.phaser.io/index.html?dir=physics/arcade/&q=
 
-[![IMAGE ALT TEXT](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](
+[![](https://img.youtube.com/vi/7rcw_9Bqso0/mqdefault.jpg)](
 
 https://www.youtube.com/watch?v=7rcw_9Bqso0&ab_channel=WClarkson "collision shape and size")
 
