@@ -22,9 +22,11 @@ https://phaser.discourse.group/t/circular-collider-using-setcircle-is-not-centre
 
 ---
 
-```
+
 .setInteractive is to get pointer input events. Change the shape/ hit area like this:
 
+
+```
 let star = this.add.image(100,100, “star”)
 var shape = new Phaser.Geom.Polygon([ 0, 143, 200, 143, 220, 200, 0, 200 ]);
 star.setInteractive(shape, Phaser.Geom.Polygon.Contains);
