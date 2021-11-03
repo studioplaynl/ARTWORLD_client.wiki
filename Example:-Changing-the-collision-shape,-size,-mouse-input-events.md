@@ -41,8 +41,14 @@ graphics.moveTo(shape.points[0].x, shape.points[0].y);
 for (var i = 1; i < shape.points.length; i++) { graphics.lineTo(shape.points[i].x, shape.points[i].y); }
 graphics.closePath(); graphics.strokePath();
 ```
+
+---
 ![](https://maartenvanderglas.com/NOTPRIV/artworld/wp-content/uploads/sites/7/2021/09/Screenshot-from-2021-09-24-12-55-57-282x300.png)
+
 mousing over the green shape makes the start change color
+
+---
+
 Mouse input with setInteractive, input area, attach input to GameObject:
 ```
 this.location2DialogBox = this.add.graphics();
