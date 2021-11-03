@@ -44,7 +44,7 @@ for (var i = 1; i < shape.points.length; i++) { graphics.lineTo(shape.points[i].
 graphics.closePath(); graphics.strokePath();
 ```
 
----
+
 ![](https://maartenvanderglas.com/NOTPRIV/artworld/wp-content/uploads/sites/7/2021/09/Screenshot-from-2021-09-24-12-55-57-282x300.png)
 
 mousing over the green shape makes the start change color
