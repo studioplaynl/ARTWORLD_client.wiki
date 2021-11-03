@@ -2,7 +2,11 @@ All collision examples:
 
 http://labs.phaser.io/index.html?dir=physics/arcade/&q=
 
-https://www.youtube.com/watch?v=7rcw_9Bqso0&ab_channel=WClarkson
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](
+
+https://www.youtube.com/watch?v=7rcw_9Bqso0&ab_channel=WClarkson "collision shape and size")
+
+
 The video explains how to set the size of the collision rectangle
 
 Eg star object set the box to 100, 200 pix, true sets it in the middle
