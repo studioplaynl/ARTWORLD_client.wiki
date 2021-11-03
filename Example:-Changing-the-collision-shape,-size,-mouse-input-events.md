@@ -2,9 +2,7 @@ All collision examples:
 
 http://labs.phaser.io/index.html?dir=physics/arcade/&q=
 
-[![](https://img.youtube.com/vi/7rcw_9Bqso0/mqdefault.jpg)](
-
-https://www.youtube.com/watch?v=7rcw_9Bqso0&ab_channel=WClarkson "collision shape and size")
+[![alt text](https://img.youtube.com/vi/7rcw_9Bqso0/mqdefault.jpg)](https://www.youtube.com/watch?v=7rcw_9Bqso0&ab_channel=WClarkson "collision shape and size")
 
 
 The video explains how to set the size of the collision rectangle
