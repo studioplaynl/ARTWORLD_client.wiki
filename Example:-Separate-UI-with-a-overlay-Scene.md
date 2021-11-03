@@ -1,4 +1,4 @@
-http://labs.phaser.io/edit.html?src=src%5Cscenes%5Cui%20scene.js" target="_blank" rel="noreferrer noopener">http://labs.phaser.io/edit.html?src=src%5Cscenes%5Cui%20scene.js
+http://labs.phaser.io/edit.html?src=src%5Cscenes%5Cui%20scene.js
 
 More on mixing scenes:
 
