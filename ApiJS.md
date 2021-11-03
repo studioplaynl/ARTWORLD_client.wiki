@@ -9,26 +9,36 @@
 
 
 ## getAccount(id, avatar)
+```
+{
+“id”: “b9ae6807-1ce1-4b71-a8a3-f5958be4d340”,
 
-output: 
 
-Object format:
+“username”: “user1”,
 
-avatar_url: “avatar/b9ae6807-1ce1-4b71-a8a3-f5958be4d340/1.png”
 
-create_time: “2021-08-12T15:08:40Z”
+“avatar_url”: “avatar/b9ae6807-1ce1-4b71-a8a3-f5958be4d340/1.png”,
 
-id: “b9ae6807-1ce1-4b71-a8a3-f5958be4d340”
 
-lang_tag: “en”
+“lang_tag”: “en”,
 
-metadata: “{\”azc\”: null, \”role\”: \”admin\”}
 
-update_time: “2021-08-31T13:20:58Z”
+“metadata”: “{\”azc\”: null, \”role\”: \”admin\”}”,
+“online”: true,
 
-url: “https://artworldstudioplay.s3.eu-central-1.amazonaws.com/avatar/b9ae6807-1ce1-4b71-a8a3-f5958be4d340/1.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAR7FDNFNP252ENA7M%2F20210913%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=20210913T111913Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=765a3a21af9d45d0395f2c9afc9209b0c6e7c8a256487d16284daa497d0462f8”
 
-username: “user1”
+“create_time”: “2021-08-12T15:08:40Z”,
+
+
+“update_time”: “2021-08-31T13:20:58Z”,
+
+
+“url”: “https://artworldstudioplay.s3.eu-central-1.amazonaws.com/avatar/b9ae6807-1ce1-4b71-a8a3-f5958be4d340/1.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAR7FDNFNP252ENA7M%2F20210903%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=20210903T102804Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=f3b9b09d7fc80094c460c8434da77e41d1dfacdcaa5bd211099b711647f2f1d4”
+
+
+}
+```
+The url is the actual avatar url, the url is called via getAccount, getUrl, but with a couple of await functions it takes a bit for the url to load via the getAccount function.
 
 ## getAvatar(avatar_url)
 
