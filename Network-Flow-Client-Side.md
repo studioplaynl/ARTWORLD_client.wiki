@@ -158,7 +158,7 @@ attachtAvatarToOnlinePlayer(player, preExisting)
 ```
 
 ## 6. CHANGE LOCATIONS
-LocationA:
+**LocationA:**
 ```
 manageSession.socket.rpc("leave", locationA)
 
@@ -170,7 +170,7 @@ manageSession.socket.rpc("leave", locationA)
       this.scene.start(locationScene)
     }, 1000)
 ```
-LocationB:
+**LocationB:**
 ```
 manageSession.createPlayer = true
  
