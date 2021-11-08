@@ -35,7 +35,7 @@ client.authenticateEmail(email, password, create)
     .then((response)=> {  Session.set(session)
 getAccount() }
 ```
-## 3 No the Session is not empty -> MainMenu.js
+## 3. No the Session is not empty -> MainMenu.js
 
 ```
    //* check if the user profile is loaded, to be able to send the player to the right location
@@ -71,7 +71,7 @@ getAccount() }
   }
 ```
 
-## 4A networkBoot_Scene.js
+## 4A. networkBoot_Scene.js
 ```
 manageSession.createPlayer = true
     
@@ -82,7 +82,7 @@ manageSession.createPlayer = true
 })
 ```
 
-## 4B manageSession.js
+## 4B. manageSession.js
 
 ```
 createSocket
@@ -94,7 +94,7 @@ getStreamUsers (“join”, this.location)
 socket.onstreampresence
 ```
 
-## 5 locationX_Scene.js
+## 5.locationX_Scene.js
 
 ```
 manageSession.createPlayer = true
@@ -106,7 +106,7 @@ createOnlinePlayers()
 attachtAvatarToOnlinePlayer(player, preExisting)
 ```
 
-## 6 CHANGE LOCATIONS
+## 6. CHANGE LOCATIONS
 LocationA:
 ```
 manageSession.socket.rpc("leave", locationA)
