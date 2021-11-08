@@ -35,7 +35,56 @@ Profile.subscribe((value) => {
 ```
 client.authenticateEmail(email, password, create)
     .then((response)=> {  Session.set(session)
-getAccount() }
+getAccount()}
+```
+### Session object:
+```
+Session$1 
+{
+created_at: “1636024979”,
+
+expires_at: “1636032179”,
+
+token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiI1MjY0ZGMyMy1hMzM5LTQwZGItYmI4NC1lMDg0OWRlZDRlNjgiLCJ1c24iOiJ1c2VyMTEiLCJleHAiOjE2MzYwMzIxNzl9.HVT1r90Ud5cHd-I5PcqxIuygHmTlDRWBhN-7FeHhQSA"
+
+user_id: "5264dc23-a339-40db-bb84-e0849ded4e68",
+
+username: "user11",
+
+vars: undefined
+}
+```
+
+### Profile Object **without URL**
+```
+$Profile
+{
+avatar_url: "avatar/5264dc23-a339-40db-bb84-e0849ded4e68/current.png"
+create_time: "2021-10-16T17:28:59Z"
+edge_count: 4
+id: "5264dc23-a339-40db-bb84-e0849ded4e68"
+lang_tag: "en"
+meta: {azc: 'Amsterdam', posX: 528, posY: 800, role: 'speler', user_id: '', …}
+metadata: "{\"azc\": \"Amsterdam\", \"posX\": 528, \"posY\": 800, \"role\": \"speler\", \"user_id\": \"\", \"location\": \"location1\"}"
+update_time: "2021-11-03T16:00:14Z"
+username: "user11"
+}
+```
+### Profile Object **WITH URL**
+```
+$Profile
+{
+avatar_url: "avatar/5264dc23-a339-40db-bb84-e0849ded4e68/current.png"
+create_time: "2021-10-16T17:28:59Z"
+edge_count: 4
+id: "5264dc23-a339-40db-bb84-e0849ded4e68"
+lang_tag: "en"
+meta: {azc: 'Amsterdam', posX: 528, posY: 800, role: 'speler', user_id: '', …}
+metadata: "{\"azc\": \"Amsterdam\", \"posX\": 528, \"posY\": 800, \"role\": \"speler\", \"user_id\": \"\", \"location\": \"location1\"}"
+update_time: "2021-11-03T16:00:14Z"
+url: "https://artworldstudioplay.s3.eu-central-1.amazonaws.com/avatar/5264dc23-a339-40db-bb84-e0849ded4e68/current.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAR7FDNFNP252ENA7M%2F20211104%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=20211104T120408Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=f85d6c618c85f2561803d2fcb86a5a2288d6b8bf7325d0c7effe8268df36d26c"
+username: "user11"
+}
 ```
 ## 3. No the Session is not empty -> MainMenu.js
 
