@@ -94,7 +94,7 @@ getStreamUsers (“join”, this.location)
 socket.onstreampresence
 ```
 
-## 5.locationX_Scene.js
+## 5. locationX_Scene.js
 
 ```
 manageSession.createPlayer = true
