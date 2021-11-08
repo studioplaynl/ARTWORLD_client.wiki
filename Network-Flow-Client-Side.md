@@ -35,7 +35,7 @@ client.authenticateEmail(email, password, create)
     .then((response)=> {  Session.set(session)
 getAccount() }
 ```
-## No the Session is not empty -> MainMenu.js
+## 3 No the Session is not empty -> MainMenu.js
 
 ```
    //* check if the user profile is loaded, to be able to send the player to the right location
