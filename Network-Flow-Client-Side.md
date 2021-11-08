@@ -1,5 +1,5 @@
-# Graphical flow of the network:
-## [Figma: network flow client](https://www.figma.com/file/v1VYHMOh1OW8Gy0bhY1g7K/artworld-network-architecture?node-id=0%3A1)
+### Graphical flow of the network:
+### [Figma: network flow client](https://www.figma.com/file/v1VYHMOh1OW8Gy0bhY1g7K/artworld-network-architecture?node-id=0%3A1)
 
 ## 1. App.Svelte Is the Session empty? 
 session (https) -> token, expiration
