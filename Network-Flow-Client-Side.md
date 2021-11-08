@@ -1,5 +1,5 @@
-## 1. App.Svelte
-Is the Session empty? // session (https) -> token, expiration
+## 1. App.Svelte Is the Session empty? 
+session (https) -> token, expiration
 
 ## 2. yes, the Session is empty:
 login.Svelte
