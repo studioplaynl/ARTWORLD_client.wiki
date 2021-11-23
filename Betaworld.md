@@ -1,10 +1,12 @@
-# domains
-artworld:
+# domain names
+artworld url:
 betaworld.toekomst.school
 
-nakama:
+nakama server in nakama.svelte:
 betanakama.toekomst.school
 
+# log out / in 
+when switching from nakama.toekomst.school to betanakama.toekomst.school
 
 # current VPS
 Contabo VPS S
