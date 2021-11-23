@@ -7,7 +7,7 @@ betanakama.toekomst.school
 
 
 # current VPS
-VPS S
+Contabo VPS S
 
 4 vCPU Cores
 
