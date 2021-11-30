@@ -45,3 +45,12 @@ The url is the actual avatar url, the url is called via getAccount, getUrl, but 
 ## uploadAvatar(data)
 
 ## deleteFile(type,file,user)
+
+
+## adding locations too the backend
+
+name = "hansjes huisje" 
+value = object met gegevens
+
+updateObject("location", name, value, true)
+
