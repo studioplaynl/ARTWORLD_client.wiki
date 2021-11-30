@@ -54,3 +54,9 @@ value = object met gegevens
 
 updateObject("location", name, value, true)
 
+## alle locaties opvragen
+type = "location"  
+userID = afhankelijk of je enkel specifieke items van een user wilt ophalen
+limit = hoeveel stuk wil je ophalen(standaard 100)
+listObjects(type, userID, limit)
+
