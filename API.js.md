@@ -47,7 +47,7 @@ The url is the actual avatar url, the url is called via getAccount, getUrl, but 
 ## deleteFile(type,file,user)
 
 
-## adding locations too the backend
+## adding data (eg locations) to the backend
 function updateObject(type, name, value, pub)
 
 Example:
@@ -57,7 +57,7 @@ value = object with keys
 updateObject("location", name, value, true)
 
 ## Query all types
-listObjects(type, userID, limit)
+function listObjects(type, userID, limit)
 
 Example:
 type = "location"  
