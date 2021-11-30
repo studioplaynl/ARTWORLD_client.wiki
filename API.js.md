@@ -48,15 +48,21 @@ The url is the actual avatar url, the url is called via getAccount, getUrl, but 
 
 
 ## adding locations too the backend
+function updateObject(type, name, value, pub)
 
+Example:
 name = "hansjes huisje" 
-value = object met gegevens
+value = object with keys
 
 updateObject("location", name, value, true)
 
-## alle locaties opvragen
+## Query all types
+listObjects(type, userID, limit)
+
+Example:
 type = "location"  
-userID = afhankelijk of je enkel specifieke items van een user wilt ophalen
-limit = hoeveel stuk wil je ophalen(standaard 100)
+userID = per user, when left empty you get all types
+limit = how many you want to get(standard 100)
+
 listObjects(type, userID, limit)
 
