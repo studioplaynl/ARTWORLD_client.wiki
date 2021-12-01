@@ -50,9 +50,11 @@ The url is the actual avatar url, the url is called via getAccount, getUrl, but 
 ## adding data (eg locations) to the backend
 `function updateObject(type, name, value, pub)`
 
-Example:
-name = "hansjes huisje" 
-value = object with keys
+Example:  
+type: "home" (collection)  
+name = "hansjes huisje" (key)  
+value = object with keys (value)  
+pub: permission_read (pub)  
 
 updateObject("location", name, value, true)
 
