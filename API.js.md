@@ -60,6 +60,7 @@ updateObject("location", name, value, true)
 `function listObjects(type, userID, limit)`
 
 Example:
+
 type = "location"
 
 userID = per user, when left empty you get all types
