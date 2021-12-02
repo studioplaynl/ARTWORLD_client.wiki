@@ -65,7 +65,7 @@ Example:
 
 type = "location"
 
-userID = per user, when left empty you get all types
+userID = per user, null to get all users
 
 limit = how many you want to get(standard 100)
 
