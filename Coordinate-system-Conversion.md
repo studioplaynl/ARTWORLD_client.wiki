@@ -31,3 +31,15 @@ So we need to define a wordSize(x,y) in each scene, this way our ARTWORLDcoordin
 
 ARTWORLDcoordinates are especially important when we think where to place 'houses', artworks, etc, and when we store the last position of the player.
 
+
+***
+
+### Conventions to make this system work
+
+* import CoordinatesTranslator from "../class/CoordinatesTranslator.js"
+
+* define globally: this.worldSize = new Phaser.Math.Vector2(3000, 3000)
+
+* define locations with ARTWORLDcoordinates
+this.location1 = this.add.isotriangle(CoordinatesTranslator.artworldToPhaser2D(this.worldSize.x, -200), CoordinatesTranslator.artworldToPhaser2D(this.worldSize.y, 200), 150, 150, false, 0x8dcb0e, 0x3f8403, 0x63a505);
+    
