@@ -80,3 +80,18 @@ Behind the scenes coordinates are converted here:
 It is not yet converted in the Player.js, but it will be converted in ManageSession.sendMoveMessage, to know worldSize, we also pass scene.
 
 > In ManageSession.sendMoveMessage  
+
+
+sendMoveMessage(scene, posX, posY) {
+    //transpose phaser coordinates to artworld coordinates
+    //console.log(scene)
+    posX = CoordinatesTranslator.Phaser2DToArtworld(scene.worldSize.x, posX)
+    posY = CoordinatesTranslator.Phaser2DToArtworld(scene.worldSize.y, posY)
+
+    var opCode = 1;
+    var data =
+      '{ "posX": ' + posX + ', "posY": ' + posY + ', "location": "' + this.location + '" }'
+
+    this.socket.rpc("move_position", data)
+  } 
+
