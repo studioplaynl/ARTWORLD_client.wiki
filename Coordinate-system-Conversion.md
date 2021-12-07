@@ -64,7 +64,7 @@ Behind the scenes coordinates are converted here:
 
 * When we send Player movement over the network
 
-sendMovement(scene) {
+`sendMovement(scene) {
     if (scene.createdPlayer) {
       if (
         ManageSession.updateMovementTimer > ManageSession.updateMovementInterval
@@ -78,4 +78,4 @@ sendMovement(scene) {
       // this.scrollablePanel.y = this.player.y + 150
     }
   }
-
+`
