@@ -62,7 +62,9 @@ Behind the scenes coordinates are converted here:
 > scene.player.x = translateCoordinates.artworldToPhaser2D(this.worldSize.x, this.player.posX)   
 > scene.player.y = translateCoordinates.artworldToPhaser2D(this.worldSize.y, this.player.posY)   
 
-* When we send Player movement over the network
+* When we send Player movement over the network  
+It is not yet converted in the Player.js, but it will be converted in ManageSession.sendMoveMessage, so we pass scene, to know worldSize later on.   
+
 
 > in Player.js  
 > sendMovement(scene) {  
@@ -77,12 +79,10 @@ Behind the scenes coordinates are converted here:
 >    }
 > }
 
-It is not yet converted in the Player.js, but it will be converted in ManageSession.sendMoveMessage, to know worldSize, we also pass scene.
 
-> In ManageSession.sendMoveMessage  
+In ManageSession.sendMoveMessage   
 
-
-sendMoveMessage(scene, posX, posY) {
+`sendMoveMessage(scene, posX, posY) {
     //transpose phaser coordinates to artworld coordinates
     //console.log(scene)
     posX = CoordinatesTranslator.Phaser2DToArtworld(scene.worldSize.x, posX)
@@ -93,5 +93,5 @@ sendMoveMessage(scene, posX, posY) {
       '{ "posX": ' + posX + ', "posY": ' + posY + ', "location": "' + this.location + '" }'
 
     this.socket.rpc("move_position", data)
-  } 
+  }` 
 
