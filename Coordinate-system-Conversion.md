@@ -5,6 +5,7 @@ This means that there needs to be a conversion between what I call ARTWORLDcoord
 It is a simple conversion when we know the worldSize. 
 
 `
+
 class CoordinatesTranslator {
     constructor() {
     }
@@ -52,7 +53,9 @@ class CoordinatesTranslator {
 }
 
 export default new CoordinatesTranslator()
+
 `
+
 So we need to define a wordSize(x,y) in each scene, this way our ARTWORLDcoordinates stay consistent.
 
 ARTWORLDcoordinates are especially important when we think where to place 'houses', artworks, etc, and when we store the last position of the player.
