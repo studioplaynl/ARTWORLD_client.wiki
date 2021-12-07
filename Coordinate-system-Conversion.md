@@ -34,7 +34,14 @@ ARTWORLDcoordinates are especially important when we think where to place 'house
 
 ***
 
-### Conventions to make this system work
+### Conventions to make this system work   
+
+In Phaser everything works with Phaser2Dcoordinates   
+We design worlds with ARTWORLDcoordinates  
+On the server we store everything in ARTWROLDcoordinates, so that everything is placed as designed, also when the world has grown in each direction  
+
+That means that coordinates only have to be converted when sending it over the network, and when receiving coordinates over the networks. Also when we place Locations we do it with ARTWORLDcoordinates, and we convert them to Phaser2Dcoordinates when passing the arguments. Then Phaser just deals with them as Phaser2Dcoordinates  
+
 
 * import CoordinatesTranslator from "../class/CoordinatesTranslator.js"
 
