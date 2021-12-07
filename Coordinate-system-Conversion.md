@@ -44,4 +44,12 @@ ARTWORLDcoordinates are especially important when we think where to place 'house
 
 `this.location1 = this.add.isotriangle(CoordinatesTranslator.artworldToPhaser2D(this.worldSize.x, -200), CoordinatesTranslator.artworldToPhaser2D(this.worldSize.y, 200), 150, 150, false, 0x8dcb0e, 0x3f8403, 0x63a505)`
 
+* When the player avatar is loaded from the server, the last know position is also retreived
+
+`in Player.js attachAvatarToPlayer 
+
+//*place the player in the last known position
+scene.player.x = translateCoordinates.artworldToPhaser2D(this.worldSize.x, this.player.posX)
+scene.player.y = translateCoordinates.artworldToPhaser2D(this.worldSize.y, this.player.posY)
+`
     
