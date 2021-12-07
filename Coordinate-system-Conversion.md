@@ -64,19 +64,16 @@ Behind the scenes coordinates are converted here:
 
 * When we send Player movement over the network
 
-> in Player.js
-> sendMovement(scene) {
->    if (scene.createdPlayer) {
->      if (
->       ManageSession.updateMovementTimer > ManageSession.updateMovementInterval
->      ) {
->        //send the player position as artworldCoordinates, because we store in artworldCoordinates on the server
->        ManageSession.sendMoveMessage(scene, scene.player.x, scene.player.y);
->        //console.log(this.player.x)
->        ManageSession.updateMovementTimer = 0;
->      }
->      // this.scrollablePanel.x = this.player.x
->      // this.scrollablePanel.y = this.player.y + 150
+> in Player.js  
+> sendMovement(scene) {  
+>    if (scene.createdPlayer) {  
+>      if (  
+>       ManageSession.updateMovementTimer > ManageSession.updateMovementInterval  
+>      ) {  
+>        //send the player position as artworldCoordinates, because we store in artworldCoordinates on the server  
+>        ManageSession.sendMoveMessage(scene, scene.player.x, scene.player.y)  
+>        ManageSession.updateMovementTimer = 0  
+>      }  
 >    }
 >  }
 
