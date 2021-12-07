@@ -64,7 +64,6 @@ Behind the scenes coordinates are converted here:
 
 * When we send Player movement over the network
 
-> In Player.js
 sendMovement(scene) {
     if (scene.createdPlayer) {
       if (
