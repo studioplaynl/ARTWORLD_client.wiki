@@ -75,5 +75,8 @@ Behind the scenes coordinates are converted here:
 >        ManageSession.updateMovementTimer = 0  
 >      }  
 >    }
->  }
+> }
 
+It is not yet converted in the Player.js, but it will be converted in ManageSession.sendMoveMessage, to know worldSize, we also pass scene.
+
+> In ManageSession.sendMoveMessage  
