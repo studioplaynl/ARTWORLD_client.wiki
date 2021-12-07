@@ -49,6 +49,9 @@ ARTWORLDcoordinates are especially important when we think where to place 'house
    in Player.js attachAvatarToPlayer 
 
    //*place the player in the last known position
+
    scene.player.x = translateCoordinates.artworldToPhaser2D(this.worldSize.x, this.player.posX)
+
    scene.player.y = translateCoordinates.artworldToPhaser2D(this.worldSize.y, this.player.posY)
+
     
