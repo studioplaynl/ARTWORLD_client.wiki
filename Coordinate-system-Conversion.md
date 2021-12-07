@@ -36,12 +36,14 @@ ARTWORLDcoordinates are especially important when we think where to place 'house
 
 ### Conventions to make this system work   
 
-In Phaser everything works with Phaser2Dcoordinates   
-We design worlds with ARTWORLDcoordinates  
-On the server we store everything in ARTWROLDcoordinates, so that everything is placed as designed, also when the world has grown in each direction  
+* In Phaser everything works with Phaser2Dcoordinates   
+* We design worlds with ARTWORLDcoordinates  
+* On the server we store everything in ARTWROLDcoordinates, so that everything is placed as designed, also when the world has grown in each direction  
 
-That means that coordinates only have to be converted when sending it over the network, and when receiving coordinates over the networks. Also when we place Locations we do it with ARTWORLDcoordinates, and we convert them to Phaser2Dcoordinates when passing the arguments. Then Phaser just deals with them as Phaser2Dcoordinates  
+That means that coordinates only have to be converted when sending it over the network, and when receiving coordinates over the networks. 
+ Also when we place Locations we do it with ARTWORLDcoordinates, and we convert them to Phaser2Dcoordinates when passing arguments.  Then Phaser just deals with them as Phaser2Dcoordinates  
 
+In practice what we have to do when making a scene:
 
 * import CoordinatesTranslator from "../class/CoordinatesTranslator.js"
 
@@ -51,6 +53,8 @@ That means that coordinates only have to be converted when sending it over the n
 
 `this.location1 = this.add.isotriangle(CoordinatesTranslator.artworldToPhaser2D(this.worldSize.x, -200), CoordinatesTranslator.artworldToPhaser2D(this.worldSize.y, 200), 150, 150, false, 0x8dcb0e, 0x3f8403, 0x63a505)`
 
+Behind the scenes coordinates are converted here:
+
 * When the player avatar is loaded from the server, the last know position is also retreived
 
 > in Player.js attachAvatarToPlayer   
@@ -58,4 +62,21 @@ That means that coordinates only have to be converted when sending it over the n
 > scene.player.x = translateCoordinates.artworldToPhaser2D(this.worldSize.x, this.player.posX)   
 > scene.player.y = translateCoordinates.artworldToPhaser2D(this.worldSize.y, this.player.posY)   
 
-    
+* When we send Player movement over the network
+
+> In Player.js
+sendMovement(scene) {
+    if (scene.createdPlayer) {
+      if (
+        ManageSession.updateMovementTimer > ManageSession.updateMovementInterval
+      ) {
+        //send the player position as artworldCoordinates, because we store in artworldCoordinates on the server
+        ManageSession.sendMoveMessage(scene, scene.player.x, scene.player.y);
+        //console.log(this.player.x)
+        ManageSession.updateMovementTimer = 0;
+      }
+      // this.scrollablePanel.x = this.player.x
+      // this.scrollablePanel.y = this.player.y + 150
+    }
+  }
+
