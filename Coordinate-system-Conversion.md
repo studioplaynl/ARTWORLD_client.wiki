@@ -41,5 +41,6 @@ ARTWORLDcoordinates are especially important when we think where to place 'house
 * define globally: this.worldSize = new Phaser.Math.Vector2(3000, 3000)
 
 * define locations with ARTWORLDcoordinates
+
 this.location1 = this.add.isotriangle(CoordinatesTranslator.artworldToPhaser2D(this.worldSize.x, -200), CoordinatesTranslator.artworldToPhaser2D(this.worldSize.y, 200), 150, 150, false, 0x8dcb0e, 0x3f8403, 0x63a505);
     
