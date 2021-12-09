@@ -87,3 +87,6 @@ for example:
 
 This is a replacement for getAvatar()
 
+if needed more filters can be added in the future, see:
+https://docs.aws.amazon.com/solutions/latest/serverless-image-handler/thumbor-filters.html
+
