@@ -29,14 +29,18 @@ response example:
 
 ## create/update locations
 if you are admin(this gives you the possibility to create locations for other users):
+
 `createObjectAdmin(id, type, name, value, pub)`
 
 if not admin:
+
 `updateObject(type, name, value, pub)`
 
 ## delete object
 if admin:
+
 `deleteObjectAdmin(id, type, name);`
 
 if not admin:
+
 `deleteObject(type, name)`
