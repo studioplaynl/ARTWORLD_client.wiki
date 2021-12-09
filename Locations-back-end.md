@@ -30,7 +30,7 @@ response example:
 ## create/update locations
 if you are admin(this gives you the possibility to create locations for other users):
 
-`createObjectAdmin(id, type, name, value, pub)`
+`updateObjectAdmin(id, type, name, value, pub)`
 
 if not admin:
 
