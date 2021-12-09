@@ -71,3 +71,15 @@ limit = how many you want to get(standard 100)
 
 listObjects(type, userID, limit)
 
+## convert images
+
+`convertImage(path,size, format)`
+
+output:
+`{
+  "url": "https://d3hkghsa3z4n1z.cloudfront.net/fit-in/64x64/filters:trim()/avatar/4ced8bff-d79c-4842-b2bd-39e9d9aa597e/current.png?signature=cbda2578e5612c70c009ebc6e0424e9025078aa94517543b310bf01eedefb167"
+}`
+
+size and format at not both required to work, either one or both will also function
+This is a replacement for getAvatar()
+
