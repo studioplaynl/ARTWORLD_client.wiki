@@ -81,5 +81,9 @@ output:
 `
 
 size and format at not both required to work, either one or both will also function
+for example:
+
+`convertImage(path,, format)` 
+
 This is a replacement for getAvatar()
 
