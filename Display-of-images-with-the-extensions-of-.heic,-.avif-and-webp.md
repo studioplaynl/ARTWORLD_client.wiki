@@ -39,3 +39,11 @@ Some images get the black background color after conversion, some does not displ
 https://user-images.githubusercontent.com/71214731/145584140-3ca3ee14-81d6-41ce-91a1-2f3c43f690ef.png
 All images are displayed as they are supposed.
 
+### This format can be used to be able to load an image from several alternative formats according to browser support
+
+"this.load.image('museum', [
+    'museum.webp',
+    'museum.avif',
+    'museum.png'
+]);"
+
