@@ -90,3 +90,16 @@ This is a replacement for getAvatar()
 if needed more filters can be added in the future, see:
 https://docs.aws.amazon.com/solutions/latest/serverless-image-handler/thumbor-filters.html
 
+`listAllObjects(type)`
+type is bijvoorbeeld drawing, location, world enz...
+is verplicht, als respons krijg je:
+
+`
+{
+  "value": "{\"posX\": 123, \"posY\": 123}",
+  "username": "user12",
+  "user_id": "ac943677-b181-4113-98ec-6586fe2ab9cb",
+  "key": "testhuisje",
+  "collection": "home"
+}
+`
