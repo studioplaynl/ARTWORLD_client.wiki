@@ -20,10 +20,11 @@ sudo apt-get install docker docker-compose nginx golang
 # get nginx up and running:
 - start by editing /var/www/nginx with the correct domain and folder settings
 
-`
-sudo cp /var/www/nginx /etc/nginx/sites-enabled/artworld 
-sudo systemctl restart nginx
-`
+
+`sudo cp /var/www/nginx /etc/nginx/sites-enabled/artworld `
+
+`sudo systemctl restart nginx`
+
 
 - set your dns settings to point the domain to the correct IP adress
 
@@ -36,10 +37,11 @@ sudo systemctl restart nginx
 
 - clone the artworld server code to your home directory
 - edit config.yml if necessary
-`
-go mod vendor
-npm run docker
-`
+
+` go mod vendor`
+
+ `npm run docker`
+
 server should be live now.
 
 
