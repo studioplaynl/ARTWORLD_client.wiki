@@ -1,7 +1,9 @@
 # needed
-- up to date Linux machine (with correct security in place!)
+- up to date Linux machine (with correct security in place!) (contabo/digital ocean)
 - nginx
 - docker
+- golang
+- basic linux experience
 
 
 # startup
