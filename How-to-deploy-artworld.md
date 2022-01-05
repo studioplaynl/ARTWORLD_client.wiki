@@ -9,7 +9,7 @@
 # startup
 
 `
-sudo apt-get install docker docker-compose nginx golang
+sudo apt-get install docker docker-compose nginx golang certbot
 `
 
 
