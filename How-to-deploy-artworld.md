@@ -7,7 +7,7 @@
 # startup
 
 `
-sudo apt-get install docker docker-compose nginx
+sudo apt-get install docker docker-compose nginx golang
 `
 
 
@@ -15,82 +15,32 @@ sudo apt-get install docker docker-compose nginx
 
 - clone ARTWORLD_client code to /var/www/artworld/
 
-`
-touch /etc/nginx/sites-enabled/artworld
-`
+-edit your server domain name in ./src/nakama.svelte
 
-place in this file the following:
-
-`
-
-server {
-    server_name artworld.toekomst.school;
-    root /var/www/artworld/ARTWORLD_client/public;
-    index index.html;
-
-    location /nakama {
-                    proxy_pass http://127.0.0.1:7350;
-  }
-
-
-    location / {
-        try_files $uri $uri/ @router;
-        index index.html index.php;
-        error_page 403 = @router;
-        error_page 404 = @router;
-    }
-
-
-    location ~ (.php|\/[^./]+)$ {
-        rewrite ^(.*)$ /index.php break;
-        fastcgi_pass unix:/var/run/php/php7.4-fpm.sock;
-        fastcgi_index  index.php;
-        fastcgi_param HTTP_PROXY "";
-        fastcgi_param  SCRIPT_FILENAME $document_root$fastcgi_script_name;
-        include fastcgi_params;
-    }
-
-    location @router {
-        rewrite ^(.*)$ /index.php break;
-        fastcgi_pass unix:/var/run/php/php7.4-fpm.sock;
-        fastcgi_index  index.php;
-        fastcgi_param HTTP_PROXY "";
-        fastcgi_param  SCRIPT_FILENAME $document_root$fastcgi_script_name;
-        include fastcgi_params;
-    }
-
-    listen [::]:443 ssl; # managed by Certbot
-    listen 443 ssl; # managed by Certbot
-    ssl_certificate /etc/letsencrypt/live/artworld.toekomst.school/fullchain.pem; # managed by Certbot
-    ssl_certificate_key /etc/letsencrypt/live/artworld.toekomst.school/privkey.pem; # managed by Certbot
-    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
-    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
-
-
-
-
-
-}
-
-
-
-
-
-server {
-    if ($host = artworld.toekomst.school) {
-        return 301 https://$host$request_uri;
-    } # managed by Certbot
-
-    listen 80;
-    listen [::]:80;
-    server_name  artworld.toekomst.school;
-    return 404; # managed by Certbot
-
-
-}
-
+# get nginx up and running:
+- start by editing /var/www/nginx with the correct domain and folder settings
 
 `
+sudo cp /var/www/nginx /etc/nginx/sites-enabled/artworld 
+sudo systemctl restart nginx
+`
+
+- set your dns settings to point the domain to the correct IP adress
+
+- get certbot for a certificate(as shown in the config example)
+
+- now you can test the domain and see if the clientside code is up and running.
 
 
 # server code
+
+- clone the artworld server code to your home directory
+- edit config.yml if necessary
+`
+go mod vendor
+npm run docker
+`
+server should be live now.
+
+
+## troubleshoot
