@@ -1,5 +1,6 @@
 ## Via general purpose this.input.on(‘drag’
-`
+
+
 var container = this.add.container(400, 300, [ bg, text ]);
 
 container.setSize(bg.width, bg.height);
@@ -26,11 +27,11 @@ this.input.on('drag', function (pointer, gameObject, dragX, dragY) {
     gameObject.y = dragY;
 
 });
-`
+
 
 ## 2. Via per object .setInteractive( { draggable: true })
 
-`
+
 this.mario_star.setInteractive({ draggable: true })
 
 this.mario_star.on('dragstart', function (pointer) {
@@ -47,13 +48,13 @@ this.mario_star.on('dragend', function (pointer) {
             this.clearTint();
 
         })
-`
+
 
 ## 3. Via general input check but with with checking, turning on/off listeners
 
-https://www.youtube.com/watch?v=t56DvozbZX4&ab_channel=WClarkson
+**[https://www.youtube.com/watch?v=t56DvozbZX4&ab_channel=WClarkson](https://www.youtube.com/watch?v=t56DvozbZX4&ab_channel=WClarkson)**
 
-`
+
 var dot = this.add.image(xx, yy, "dot" +i
 dot.setInteractive()
 }
@@ -77,4 +78,3 @@ this.input.on('pointerdown', this.startDrag, this) // turn back on input for poi
 this.input.off('pointermove', this.doDrag, this) // turn off drag
 this.input.off('pointerup', this.stopDrag, this)
 }
-`
