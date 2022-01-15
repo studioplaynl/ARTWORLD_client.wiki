@@ -9,18 +9,6 @@
 
     this.input.setDraggable(container);
 
-    container.on('pointerover', function () {
-
-    bg.setTint(0x44ff44);
-
-    });
-
-    container.on('pointerout', function () {
-
-    bg.clearTint();
-
-    });
-
     this.input.on('drag', function (pointer, gameObject, dragX, dragY) {
 
     gameObject.x = dragX;
