@@ -26,7 +26,7 @@
             this.setTint(0xff0000);
         })
 
-    this.mario_star.on('drag', function (ponter, dragX, dragY) {
+    this.mario_star.on('drag', function (pointer, dragX, dragY) {
             this.x = dragX;
             this.y = dragY;
         })
