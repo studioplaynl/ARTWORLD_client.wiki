@@ -71,24 +71,26 @@ limit = how many you want to get(standard 100)
 
 ## listObjects(type, userID, limit)
 
-`[`
-  `{`
-    `"collection": "home",`
-    `"key": "Amsterdam",`
-    `"permission_read": 2,`
-    `"permission_write": 1,`
-    `"value": {`
-      `"url": "home/5264dc23-a339-40db-bb84-e0849ded4e68/current.png",`
-      `"posX": 228.16,`
-      `"posY": 57.66,`
-      `"userName": "user11"`
-    `},`
-    `"version": "d1be852d6a66654ec9faa878fcb41b7d",`
-    `"user_id": "5264dc23-a339-40db-bb84-e0849ded4e68",`
-    `"create_time": "2022-01-12T12:31:53Z",`
-    `"update_time": "2022-01-13T15:45:02Z"`
-  `}`
-`]`
+```
+[
+  {
+    "collection": "home",
+    "key": "Amsterdam",
+    "permission_read": 2,
+    "permission_write": 1,
+    "value": {
+      "url": "home/5264dc23-a339-40db-bb84-e0849ded4e68/current.png",
+      "posX": 228.16,
+      "posY": 57.66,
+      "userName": "user11"
+    },
+    "version": "d1be852d6a66654ec9faa878fcb41b7d",
+    "user_id": "5264dc23-a339-40db-bb84-e0849ded4e68",
+    "create_time": "2022-01-12T12:31:53Z",
+    "update_time": "2022-01-13T15:45:02Z"
+  }
+]
+```
 
 
 ## convert images
