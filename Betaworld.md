@@ -4,9 +4,7 @@ artworld url:
 
     betaworld.toekomst.school
 
-**nakama server**
-
- edit in nakama.svelte:
+**nakama server / nakama.svelte:**
 
     betanakama.toekomst.school
 
