@@ -1,9 +1,13 @@
 # domain names
+
 artworld url:
+
     betaworld.toekomst.school
 
 **nakama server**
+
  edit in nakama.svelte:
+
     betanakama.toekomst.school
 
 # log out / in 
