@@ -1,12 +1,14 @@
 # domain names
 
-artworld url:
 
-    betaworld.toekomst.school
 
 **nakama server / nakama.svelte:**
 
     betanakama.toekomst.school
+
+artworld url:
+
+    betaworld.toekomst.school
 
 # log out / in 
 when switching from nakama.toekomst.school to betanakama.toekomst.school
