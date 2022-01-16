@@ -71,6 +71,9 @@ limit = how many you want to get(standard 100)
 
 ## listObjects(type, userID, limit)
 
+### examples 
+listObjects('home','5264dc23-a339-40db-bb84-e0849ded4e68')
+
 ```
 [
   {
