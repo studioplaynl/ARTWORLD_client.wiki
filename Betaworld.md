@@ -2,7 +2,7 @@
 
 
 
-**nakama server / __nakama.svelte__**
+**nakama server / _nakama.svelte_**
 
     betanakama.toekomst.school
 
