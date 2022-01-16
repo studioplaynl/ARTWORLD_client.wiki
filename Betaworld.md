@@ -6,7 +6,7 @@
 
     betanakama.toekomst.school
 
-artworld url:
+Visit betaworld in the browser via url:
 
     betaworld.toekomst.school
 
