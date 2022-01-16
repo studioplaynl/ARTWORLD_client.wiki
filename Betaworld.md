@@ -6,9 +6,9 @@
 
     betanakama.toekomst.school
 
-Visit betaworld in the browser via url:
+Visit betaworld:
 
-    betaworld.toekomst.school
+    https://betaworld.toekomst.school
 
 # log out / in 
 when switching from nakama.toekomst.school to betanakama.toekomst.school
