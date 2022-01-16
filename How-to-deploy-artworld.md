@@ -17,6 +17,17 @@ sudo apt-get install docker docker-compose nginx golang certbot
 
 - clone ARTWORLD_client code to /var/www/artworld/
 
+```
+mkdir /var/www/artworld
+cd /var/www/artworld
+wget https://github.com/studioplaynl/ARTWORLD_client/archive/refs/heads/main.zip
+unzip main
+mv ARTWORLD_client-main/ ARTWORLD_client
+cd ARTWORLD_client/
+npm install
+npm run build
+```
+
 -edit your server domain name in ./src/nakama.svelte
 
 # get nginx up and running:
