@@ -58,7 +58,7 @@ npm run build
 server should be live now.
 
 
-# backup
+# clone to betaworld server
 
 ```
 sudo docker commit artworld_nakama_server_nakama_1 artworld_nakama
