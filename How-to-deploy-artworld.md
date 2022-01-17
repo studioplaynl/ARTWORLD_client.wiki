@@ -59,6 +59,7 @@ server should be live now.
 
 
 # clone to betaworld server
+this has als9o been automated as a cron job, running at 1am each day
 
 ```
 sudo docker commit artworld_nakama_server_nakama_1 artworld_nakama
