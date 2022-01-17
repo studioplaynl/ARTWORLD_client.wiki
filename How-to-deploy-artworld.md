@@ -58,4 +58,18 @@ npm run build
 server should be live now.
 
 
+# backup
+
+```
+sudo docker commit artworld_nakama_server_nakama_1 artworld_nakama
+sudo docker save artworld_nakama | gzip | ssh root@185.193.67.152 'gunzip | docker load'
+
+sudo docker commit artworld_nakama_server_postgres_1 artworld_postgres
+sudo docker save artworld_postgres | gzip | ssh root@185.193.67.152 'gunzip | docker load'
+
+
+```
+
+
+
 ## troubleshoot
