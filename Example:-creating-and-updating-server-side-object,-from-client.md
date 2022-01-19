@@ -4,6 +4,7 @@ Example: Liked array of artworks
 1.c if the object exists, parse it to local array (ManageSession.allLiked)
 
 We get a server Object with
+
     [listObjects("Liked", ManageSession.userProfile.id, 10)]
 
 This is a promise, so we use Promise.all() to resolve a async/ await function inline.
