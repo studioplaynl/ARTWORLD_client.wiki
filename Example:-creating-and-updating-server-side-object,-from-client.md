@@ -12,7 +12,7 @@ Promise.all is easier to use then Promise, because it gives the result in one li
 
     Promise.all([listObjects("Liked", ManageSession.userProfile.id, 10)])
       .then((values) => {
-        ManageSession.allLiked = values
+        ManageSession.allLiked = values[0]
       })
 
 If the Liked Object does not exists the Promise returns an empty array. The first member of the Promise Array is empty:
