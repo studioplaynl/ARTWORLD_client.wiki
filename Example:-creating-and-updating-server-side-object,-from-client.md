@@ -14,3 +14,7 @@ Promise.all is easier to use then Promise, because it gives the result in one li
       .then((values) => {
         ManageSession.allLiked = values
       })
+
+If the Liked Object does not exists the Promise returns an empty array. The first member of the Promise Array is empty:
+
+    [Array(0)] 0: []
