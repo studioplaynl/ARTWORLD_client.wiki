@@ -18,3 +18,22 @@ Promise.all is easier to use then Promise, because it gives the result in one li
 If the Liked Object does not exists the Promise returns an empty array. The first member of the Promise Array is empty:
 
     [Array(0)] 0: []
+
+If the Liked Object has content, then the Object in inside a one element array. Like so:
+
+    collection: "Liked"
+    create_time: "2022-01-12T12:31:53Z"
+    key: "all"
+    permission_read: 2
+    permission_write: 1
+    update_time: "2022-01-13T15:45:02Z"
+    user_id: "5264dc23-a339-40db-bb84-e0849ded4e68"
+    value: {5264dc23-a339-40db-bb84-e0849ded4e68:, 'blueDolfin1'}
+    version: "d1be852d6a66654ec9faa878fcb41b7d"
+
+So we get the data by parsing until .value rec[0][0].value
+
+    {5264dc23-a339-40db-bb84-e0849ded4e68:, 'blueDolfin1'}
+
+
+
