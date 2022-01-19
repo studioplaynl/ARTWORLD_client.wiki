@@ -11,8 +11,8 @@ This is a promise, so we use Promise.all() to resolve a async/ await function in
 Promise.all is easier to use then Promise, because it gives the result in one line
 
     Promise.all([listObjects("Liked", ManageSession.userProfile.id, 10)])
-      .then((values) => {
-        ManageSession.allLiked = values[0]
+      .then((rec) => {
+        ManageSession.allLiked = rec[0]
       })
 
 If the Liked Object does not exists the Promise returns an empty array. The first member of the Promise Array is empty:
@@ -31,7 +31,7 @@ If the Liked Object has content, then the Object in inside a one element array. 
     value: {5264dc23-a339-40db-bb84-e0849ded4e68:, 'blueDolfin1'}
     version: "d1be852d6a66654ec9faa878fcb41b7d"
 
-Parse the data further with rec[0][0].value
+Parse the data further with _rec[0][0].value_
 
     {5264dc23-a339-40db-bb84-e0849ded4e68:, 'blueDolfin1'}
 
