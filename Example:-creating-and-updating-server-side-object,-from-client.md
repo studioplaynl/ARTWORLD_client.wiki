@@ -40,12 +40,12 @@ Parse the data further with _rec[0][0].value_
 
 ***
 ### Final Code
-***
-    Promise.all([listObjects("home", ManageSession.userProfile.id, 10)])
+
+    Promise.all([listObjects("Liked", ManageSession.userProfile.id, 10)])
       .then((rec) => {
+        console.log(rec[0][0].value)
         if (rec[0].length > 0){
-          console.log(rec[0][0].value)
-        // ManageSession.allLiked = values[0]  
+        ManageSession.allLiked = rec[0][0].value  
         } else {
           ManageSession.allLiked = {}
           console.log(ManageSession.allLiked)
