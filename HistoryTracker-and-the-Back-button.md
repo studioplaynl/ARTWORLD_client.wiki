@@ -42,9 +42,11 @@ We also check whether the previous scene is a location or a house:
       previousLocation = previousLocation.locationName
     }
 
-For starting the previous scene, we give two arguments:
+For starting the previous scene, we give two arguments, and the second argument is ignored when the scene is a location, not a home.
 
     this.scene.start(previousLocation, { user_id: homeID }) 
+
+
 
 
      
