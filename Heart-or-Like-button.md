@@ -1,3 +1,4 @@
+The functionality can be found in the class ArtworkList.js
 
 1. check if it exists on the server
 1.b If the Liked object does not exists, create the object
