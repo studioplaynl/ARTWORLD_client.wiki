@@ -36,7 +36,7 @@ Parse the data further with _rec[0][0].value_
     {5264dc23-a339-40db-bb84-e0849ded4e68:, 'blueDolfin1'}
 
 
-Data of Artwork List:
+Data of Artwork List, with `listImages("drawing", this.location, 100)`
 
     collection: "drawing"
     create_time: "2022-01-18T18:36:17Z"
