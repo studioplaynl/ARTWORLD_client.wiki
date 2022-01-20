@@ -31,7 +31,7 @@ If the Liked Object has content, then the Object in inside a one element array. 
     value: {5264dc23-a339-40db-bb84-e0849ded4e68:, 'blueDolfin1'}
     version: "d1be852d6a66654ec9faa878fcb41b7d"
 
-Parse the data further with _rec[0][0].value_
+Parse the data further with `rec[0][0].value`
 
     {5264dc23-a339-40db-bb84-e0849ded4e68:, 'blueDolfin1'}
 
