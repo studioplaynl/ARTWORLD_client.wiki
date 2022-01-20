@@ -1,5 +1,5 @@
 ## Locations and Homes
-There are two types of scenes that players can enter: locations and homes. In cases when it is a location, _this.location_ contains the location name, while for a home, it contains the home's unique ID.
+There are two types of scenes that players can enter: locations and homes. In cases when it is a location, _this.location_ contains the scene name, while for a home, it contains the home's unique ID.
 
 ## History Tracker
 The class of History Tracker has two methods: _locationPush_ and _homePush_.
@@ -7,10 +7,10 @@ As the names suggest, when a player enters a location, a value of that location 
     
     { locationName: "DefaultUserHome", homeID: scene.location }
 
-Both methods have a condition, they should not be matching the value of the previous location. Otherwise, a player gets into an infinite loop when using the back button.
+Both methods have a condition, they should not be matching the value of the previous scene. Otherwise, a player gets into an infinite loop when using the back button.
 
 ## Back button
-On clicking of the back button, the last element of the array of _ManageSession.locationHistory_ is taken in order to leave the current location and stop the current scene:
+On clicking of the back button, the last element of the array of _ManageSession.locationHistory_ is taken in order to leave the current scene and stop the current scene:
 
     let currentLocationKey = ManageSession.locationHistory.pop()
     ...
@@ -18,7 +18,7 @@ On clicking of the back button, the last element of the array of _ManageSession.
     ...
     this.scene.stop(currentLocationKey)
 
-But before leaving the location, we make a check whether that location is an ordinary location or a house:
+But before leaving the scene, we check whether the scene is a location or a house:
 
     if (currentLocationKey.locationName && currentLocationKey.homeID) {
       currentLocationKey = currentLocationKey.locationName
@@ -40,7 +40,7 @@ We also check whether the previous scene is a location or a house:
       previousLocation = previousLocation.locationName
     }
 
-For starting the previous scene, we give two arguments, and the second argument is ignored when the scene is a location, not a home.
+For starting the previous scene, we provide two arguments, and the second argument is ignored when the scene is a location, not a home.
 
     this.scene.start(previousLocation, { user_id: homeID }) 
 
