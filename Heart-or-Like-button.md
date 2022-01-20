@@ -36,7 +36,19 @@ Parse the data further with _rec[0][0].value_
     {5264dc23-a339-40db-bb84-e0849ded4e68:, 'blueDolfin1'}
 
 
+Data of Artwork List:
 
+    collection: "drawing"
+create_time: "2022-01-18T18:36:17Z"
+key: "blauwSpotlijster"
+permission_read: 1
+permission_write: 1
+update_time: "2022-01-18T18:44:30Z"
+user_id: "5264dc23-a339-40db-bb84-e0849ded4e68"
+value:
+json: "drawing/5264dc23-a339-40db-bb84-e0849ded4e68/4_blauwSpotlijster.json"
+url: "drawing/5264dc23-a339-40db-bb84-e0849ded4e68/4_blauwSpotlijster.png"
+version: 4
 
 ***
 ### Final Code
