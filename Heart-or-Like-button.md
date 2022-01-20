@@ -38,8 +38,8 @@ Parse the data further with _rec[0][0].value_
 
 Data of Artwork List:
 
-    collection: "drawing"
-create_time: "2022-01-18T18:36:17Z"
+    collection: "drawing"   
+create_time: "2022-01-18T18:36:17Z"   
 key: "blauwSpotlijster"
 permission_read: 1
 permission_write: 1
