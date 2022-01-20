@@ -1,4 +1,4 @@
-Example: Liked array of artworks
+
 1. check if it exists on the server
 1.b If the Liked object does not exists, create the object
 1.c if the object exists, parse it to local array (ManageSession.allLiked)
