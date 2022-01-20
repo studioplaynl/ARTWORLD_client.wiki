@@ -7,6 +7,17 @@
 
 ## updateObject(type, name, value, pub)
 
+Example (addressbook):
+
+```
+const value = '{"user_id": "b9ae6807-1ce1-4b71-a8a3-f5958be4d340", "posX": "500", "posY": "110"}'
+const type = "addressbook"
+const name = type + "_" + ManageSession.userProfile.id
+const pub = 2
+
+updateObject(type, name, value, pub)
+```
+
 
 ## getAccount(id, avatar)
 ```
