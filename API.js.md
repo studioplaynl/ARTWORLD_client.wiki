@@ -1,13 +1,77 @@
-## uploadImage(name, type, json, img, status)
+## uploadImage(name, type, json, img, status,version, displayName)
+this function: 
+- gets upload URL for json and png
+- uupload blobs to aws
+- send and object to nakama containing:
+```
+{
+  "url": "drawing/5264dc23-a339-40db-bb84-e0849ded4e68/4_blauwSpotlijster.png",
+  "json": "drawing/5264dc23-a339-40db-bb84-e0849ded4e68/4_blauwSpotlijster.json",
+  "version": 4,
+  "displayname": "blauwSpotlijster"
+}
+```
+no responds on succes
+
 
 ## listImages(type, user, limit)
 
-## getUploadURL(type, name, filetype)
+### respons
+```
+{
+    "objects": [
+        {
+            "collection": "stopmotion",
+            "key": "1642771303290_limoenWalrus",
+            "permission_read": 2,
+            "permission_write": 1,
+            "value": {
+                "url": "stopmotion/5264dc23-a339-40db-bb84-e0849ded4e68/1_1642771303290_limoenWalrus.png",
+                "json": "stopmotion/5264dc23-a339-40db-bb84-e0849ded4e68/1_1642771303290_limoenWalrus.json",
+                "version": 1,
+                "previewUrl": "https://d3hkghsa3z4n1z.cloudfront.net/fit-in/64x64/stopmotion/5264dc23-a339-40db-bb84-e0849ded4e68/1_1642771303290_limoenWalrus.png?signature=c8c1aba753e01a6f06fd321a5a01a46fc18a483bb618ca1e2478283028a077f8",
+                "displayname": "limoenWalrus1"
+            },
+            "version": "47ef7fee1aeebeeae6bb183aa0728267",
+            "user_id": "5264dc23-a339-40db-bb84-e0849ded4e68",
+            "create_time": "2022-01-21T13:21:44Z",
+            "update_time": "2022-01-21T13:23:01Z",
+            "url": "stopmotion/5264dc23-a339-40db-bb84-e0849ded4e68/1_1642771303290_limoenWalrus"
+        }
+    ]
+}
+
+```
+
+## getUploadURL(type, name, filetype,version)
+this function creates a signed upload url for file upload to AWS
+
+
+### usage example
+
+```
+var version = 1 
+var [jsonURL, jsonLocation] = await getUploadURL("home", "current", "json", version)
+// creates route on aws "/home/user_id/1_current.json"
+```
+
+
+## updateTitle(collection, key, name, userID)
+this function:
+- picks up object
+- updates object.value.displayname
+- pushes object back to server
+
+### example
+```
+updateTitle("drawing", "12345345_geelkoe", "nieuwe naam", "`1231hh3123dasda")
+```
+
 
 
 ## updateObject(type, name, value, pub)
 
-Example (addressbook):
+### Example (addressbook):
 
 ```
 const type = "addressbook"
