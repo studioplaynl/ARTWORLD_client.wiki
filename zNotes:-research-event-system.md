@@ -71,7 +71,7 @@ function handler (x, y)
     }
 ```
 
-### On vs Once
+### Once vs On
 
 This handler will only be called once, no matter how many times the event fires
 
