@@ -221,7 +221,7 @@ repeat password - checks if password and repeat password are identical
 special - checks if the value contains no special characters
 
 
-can be used in too ways, inline, automatically sets border to red if fail
+can be used in 2 ways, inline, automatically sets border to red if fail
 example:
 ```
 <input
