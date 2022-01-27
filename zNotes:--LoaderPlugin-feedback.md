@@ -9,6 +9,40 @@ The key shows properties such as:
     totalToLoad: 5
     totalFailed: 0
     totalComplete: 5
+
+### Getting loading completion feedback
+
+this.load.image(key) will put the file in the queue
+
+this.load.start() starts the queque
+
+```
+this.load.image('cakewalk');
+this.load.image('flectrum');
+this.load.image('fork');
+
+this.load.start()
+```
+
+this.load.on('complete', ...) fires when the queue is done loading all the images.
+
+```
+this.load.on('complete', subLoadCompleted, this);
+
+function subLoadCompleted ()
+{
+    console.log('Load Complete')
+}
+```
+
+Event when the queue is done loading all the images.    
+    this.load.on('complete', ...)    
+
+Callback when a specific file has complete downloading    
+    this.load.image('taikodrummaster').on('filecomplete', addImage, this)        
+
+
+
    
 ```
 animation: ƒ (key, url, dataKey, xhrSettings)
