@@ -16,13 +16,14 @@ https://rexrainbow.github.io/phaser3-rex-notes/docs/site/tween/#play-task
 
 https://phasergames.com/phaser-3-snippets/phaser-3-tween-snippets/
 
-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+***
 
 Use case: doubble click -> move player to specific location, an other object should also be able to subscribe on that moveTo
 
 If you move a GameObject with a tween, then the progression of the tween event can be 'read', and calledback.
 
-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+***
+
 ### Scene event senders and listeners
 
 Here is our event listener, the 'handler' function. The 'this' argument is the context.
@@ -32,4 +33,20 @@ Here is our event listener, the 'handler' function. The 'this' argument is the c
 We'll use the Scenes own EventEmitter to dispatch our event
 
         `this.events.emit('chatsubo')`
-    
+
+### Event arguments
+
+The event sends 2 arguments: 200 and 300
+
+    `this.events.emit('addImage', 200, 300)`
+
+The event handles sends the arguments on to the handler function
+
+`this.events.on('addImage', handler, this)`
+
+`function handler (x, y)`
+`{`
+    `this.add.image(x, y, 'plush')`
+`}`
+
+
