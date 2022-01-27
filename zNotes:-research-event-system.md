@@ -70,3 +70,11 @@ function handler (x, y)
         this.add.image(x, y, 'plush');
     }
 ```
+
+### On vs Once
+
+This handler will only be called once, no matter how many times the event fires
+
+        this.events.once('addImage', this.handler, this)
+
+
