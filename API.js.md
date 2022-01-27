@@ -211,9 +211,13 @@ is verplicht, als respons krijg je:
 ## validate(string,type,input)
 
 ### types
+
 email - validates email adresses
+
 password - validates length is betweenm 5 and 10 characters
+
 repeat password - checks if password and repeat password are identical
+
 special - checks if the value contains no special characters
 
 
