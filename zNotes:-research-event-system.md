@@ -21,3 +21,13 @@ https://phasergames.com/phaser-3-snippets/phaser-3-tween-snippets/
 Use case: doubble click -> move player to specific location, an other object should also be able to subscribe on that moveTo
 
 If you move a GameObject with a tween, then the progression of the tween event can be 'read', and calledback.
+
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+### Scene event senders and listeners
+
+Here is our event listener, the 'handler' function. The 'this' argument is the context.
+        `this.events.on('chatsubo', this.handler, this)`
+
+We'll use the Scenes own EventEmitter to dispatch our event
+        `this.events.emit('chatsubo')`
+    
