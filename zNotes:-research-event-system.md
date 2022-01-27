@@ -26,8 +26,10 @@ If you move a GameObject with a tween, then the progression of the tween event c
 ### Scene event senders and listeners
 
 Here is our event listener, the 'handler' function. The 'this' argument is the context.
+
         `this.events.on('chatsubo', this.handler, this)`
 
 We'll use the Scenes own EventEmitter to dispatch our event
+
         `this.events.emit('chatsubo')`
     
