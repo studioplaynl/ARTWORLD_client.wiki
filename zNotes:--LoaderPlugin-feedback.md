@@ -54,10 +54,21 @@ Feedback about the download progress of  a **specific file**
             progress.fillRect(450, 500 - (value * 400), 200, value * 400);
         }
     })
+```
 
+```
     this.load.on('complete', function () {
         progress.destroy();
     })
+```
+
+```
+this.load.on('filecomplete-image-taikodrummaster', addImage, this);
+
+function addImage (key, file)
+{
+    this.add.image(400, 300, key);
+}
 ```
 
 
