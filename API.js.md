@@ -198,7 +198,7 @@ https://docs.aws.amazon.com/solutions/latest/serverless-image-handler/thumbor-fi
 type is bijvoorbeeld drawing, location, world enz...
 is verplicht, als respons krijg je:
 
-`
+```
 {
   "value": "{\"posX\": 123, \"posY\": 123}",
   "username": "user12",
@@ -206,4 +206,36 @@ is verplicht, als respons krijg je:
   "key": "testhuisje",
   "collection": "home"
 }
-`
+```
+
+## validate(string,type,input)
+
+### types
+email - validates email adresses
+password - validates length is betweenm 5 and 10 characters
+repeat password - checks if password and repeat password are identical
+special - checks if the value contains no special characters
+
+
+can be used in too ways, inline, automatically sets border to red if fail
+example:
+```
+<input
+	type="text"
+	placeholder="Enter Username"
+	name="username"
+	id="username"
+	bind:value={username}
+	on:keyup={async input => {await validate(username,"special",input)}}
+	required
+/>
+```
+
+or can used within a function as following:
+```
+if(await validate(email,"email")){
+// run action if valid
+} else {
+// run if invalid
+)
+```
