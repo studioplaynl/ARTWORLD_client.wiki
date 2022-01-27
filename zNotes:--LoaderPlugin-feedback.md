@@ -39,13 +39,31 @@ Event when the queue is done loading all the images.
   
     this.load.on('complete', ...)    
 
-Callback when a specific file has complete downloading    
+Callback when a **specific file** has complete downloading    
 
     this.load.image('taikodrummaster').on('filecomplete', addImage, this)        
 
+Feedback about the download progress of  a **specific file**
+```
+ this.load.on('fileprogress', function (file, value) {
+
+        if (file.key === 'goldrunner')
+        {
+            progress.clear();
+            progress.fillStyle(0xffffff, 0.4);
+            progress.fillRect(450, 500 - (value * 400), 200, value * 400);
+        }
+    })
+
+    this.load.on('complete', function () {
+        progress.destroy();
+    })
+```
 
 
-   
+
+
+***
 ```
 animation: ƒ (key, url, dataKey, xhrSettings)
 aseprite: ƒ (key, textureURL, atlasURL, textureXhrSettings, atlasXhrSettings)
