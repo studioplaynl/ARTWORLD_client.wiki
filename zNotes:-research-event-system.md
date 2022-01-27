@@ -42,11 +42,11 @@ The event sends 2 arguments: 200 and 300
 
 The event handles sends the arguments on to the handler function
 
-`this.events.on('addImage', handler, this)`
+```this.events.on('addImage', handler, this)
 
-`function handler (x, y)`
-`{`
-    `this.add.image(x, y, 'plush')`
-`}`
-
+function handler (x, y)
+{
+    this.add.image(x, y, 'plush')
+}
+```
 
