@@ -35,10 +35,12 @@ function subLoadCompleted ()
 }
 ```
 
-Event when the queue is done loading all the images.    
+Event when the queue is done loading all the images.  
+  
     this.load.on('complete', ...)    
 
 Callback when a specific file has complete downloading    
+
     this.load.image('taikodrummaster').on('filecomplete', addImage, this)        
 
 
