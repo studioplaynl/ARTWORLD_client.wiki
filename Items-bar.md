@@ -1,18 +1,14 @@
 Plan
 
 Player:
-- The player gets a fixed items bar on the bottom left side of the screen;
+- items bar around the player, following the player
 - The layer items bar has profile (home), liked, friend's homes, achievements.
 
 
-Online player:
-- On the bottom right side of the screen the item bar appears once the online player is clicked;
+onlinePlayer:
+- items bar around the onlinePlayer, following the player
 - The layer items bar has home, likes.
 
-Steps of online player:
-1) SetInteractive();
-2) On pointer up display items bar on the right bottom of the screen;
-3) Close method;
 
 ***
 
@@ -22,3 +18,13 @@ scene.playerLikedPanelKeys data structure:
 {artworks: Array(3)}
 {name: 'geelCoral_128'}
 ```
+
+***
+
+allLikedArray:
+drawing/5264dc23-a339-40db-bb84-e0849ded4e68/geelCoral.png
+drawing/5264dc23-a339-40db-bb84-e0849ded4e68/witMurene.png
+drawing/5264dc23-a339-40db-bb84-e0849ded4e68/4_blauwSpotlijster.png
+drawing/5264dc23-a339-40db-bb84-e0849ded4e68/magentaGemeenschappelijke-vlieg.png
+
+
