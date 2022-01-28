@@ -34,10 +34,7 @@ function subLoadCompleted ()
     console.log('Load Complete')
 }
 ```
-
-Event when the queue is done loading all the images.  
-  
-    this.load.on('complete', ...)    
+ 
 
 
 Feedback about the download progress of  a **specific file**
