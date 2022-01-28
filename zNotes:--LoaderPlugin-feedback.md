@@ -39,18 +39,6 @@ Event when the queue is done loading all the images.
   
     this.load.on('complete', ...)    
 
-Callback when a **specific file** has complete downloading    
-
-```
-this.load.image('taikodrummaster').on('filecomplete', addImage, this) 
-
-function addImage (key, file)
-{
-    this.add.image(400, 300, key);
-}
-```
-[https://phaser.io/examples/v3/view/loader/loader-events/file-complete-event#](https://phaser.io/examples/v3/view/loader/loader-events/file-complete-event#)
-
 
 Feedback about the download progress of  a **specific file**
 ```
@@ -79,7 +67,7 @@ function addImage (key, file)
     this.add.image(400, 300, key);
 }
 ```
-
+[https://phaser.io/examples/v3/view/loader/loader-events/file-complete-event#](https://phaser.io/examples/v3/view/loader/loader-events/file-complete-event#)
 
 
 
