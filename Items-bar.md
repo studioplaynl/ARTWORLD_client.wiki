@@ -15,9 +15,10 @@ Steps of online player:
 3) Close method;
 
 ***
-```
+
 scene.playerLikedPanelKeys data structure:
 
+```
 {artworks: Array(3)}
 {name: 'geelCoral_128'}
 ```
