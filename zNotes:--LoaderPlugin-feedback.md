@@ -75,6 +75,8 @@ function addImage (key, file)
 
 
 ***
+### Loader key object
+
 ```
 animation: ƒ (key, url, dataKey, xhrSettings)
 aseprite: ƒ (key, textureURL, atlasURL, textureXhrSettings, atlasXhrSettings)
