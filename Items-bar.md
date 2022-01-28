@@ -29,3 +29,4 @@ drawing/5264dc23-a339-40db-bb84-e0849ded4e68/4_blauwSpotlijster.png
 drawing/5264dc23-a339-40db-bb84-e0849ded4e68/magentaGemeenschappelijke-vlieg.png
 ```
 
+![doc](https://docs.google.com/drawings/d/e/2PACX-1vROJUnkcd2Ss6kGnzEE-MOiN3T34qXeTpuZTq1TiWB4gthcQdZa92aZNvLVePTmWE00-sjs43tmP1Nv/pub?w=2282&h=2026)
