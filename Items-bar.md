@@ -13,3 +13,11 @@ Steps of online player:
 1) SetInteractive();
 2) On pointer up display items bar on the right bottom of the screen;
 3) Close method;
+
+***
+```
+scene.playerLikedPanelKeys data structure:
+
+{artworks: Array(3)}
+{name: 'geelCoral_128'}
+```
