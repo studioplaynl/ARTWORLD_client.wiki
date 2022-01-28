@@ -67,6 +67,8 @@ function addImage (key, file)
     this.add.image(400, 300, key);
 }
 ```
+[https://phaser.io/examples/v3/view/loader/loader-events/file-complete-event-with-key](https://phaser.io/examples/v3/view/loader/loader-events/file-complete-event-with-key)
+
 [https://phaser.io/examples/v3/view/loader/loader-events/file-complete-event#](https://phaser.io/examples/v3/view/loader/loader-events/file-complete-event#)
 
 
