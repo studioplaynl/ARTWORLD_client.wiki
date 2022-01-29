@@ -69,7 +69,9 @@ updateTitle("drawing", "12345345_geelkoe", "nieuwe naam", "`1231hh3123dasda")
 
 
 
-## updateObject(type, name, value, pub)
+## updateObject(type, name, value, pub, userID)
+
+userID is optional, only necessary for admin and moderator functions.
 
 ### Example (addressbook):
 
