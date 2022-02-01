@@ -2,6 +2,32 @@ We want to let the user be both able to move their Avatar with both the keyboard
 
 Combining these modes of input proofs to be a bit tricky. Not in the least because moving by clicking proofs the be tricky in itself. Phaser has automatic camera following that can interfere, or tilemap bounds.
 
+***
+Methods in our Player.js class
+
+moveByCursor() - Sets .cursorKeyIsDown to true or false when either one of the keyboard moving keys is down
+movingAnimation() -
+moveByKeyboard() -
+MoveObjectToTarget() - 
+moveBySwiping() -
+moveByTapping() -
+moveByClicking() - 
+sendMovement() - 
+
+identidySurfaceOfPointerInteraction() -
+
+moveScrollablePanel()
+
+movePlayerContainer() - should we place the player, playerShadow, playerItemsBar in here, set the container to have a physics body do all the movement, the rest will automatically follow the container
+
+For the onlinePlayer we could place the onlinePlayerItemsbar in the selected onlinePlayer
+
+
+
+
+***
+
+
 Links with information:
 
 physics.moveto example: https://phaser.io/examples/v3/view/physics/arcade/move-to
