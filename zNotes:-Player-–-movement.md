@@ -11,35 +11,35 @@ That is why I will take out move with keyboard, because it relies more on updati
 Methods in our Player.js class
 
 **moveByCursor()**    
-_Sets .cursorKeyIsDown to true or false when either one of the **keyboard** moving keys is down_    
+Sets .cursorKeyIsDown to true or false when either one of the **keyboard** moving keys is down    
 
 
 **movingAnimation()**    
-_Plays the appropiate animation according to the movement flag that is set **maybe better with events!**_    
+Plays the appropiate animation according to the movement flag that is set **maybe better with events!**    
 
 **moveByKeyboard()**    
-_moves player with keyboard commands_    
+moves player with keyboard commands    
 
 **MoveObjectToTarget()**    
-_General method to move the player to a goal and detect when it has arrived_    
+General method to move the player to a goal and detect when it has arrived    
 
 **moveBySwiping()**    
-_move by swiping with mouse or finger_    
+move by swiping with mouse or finger   
 
 **moveByTapping()**    
-_move by tapping with finger_    
+move by tapping with finger    
 
 **moveByClicking()**    
-_move by double clicking_    
+move by double clicking    
 
 **sendMovement()**    
-_send movement over the network_    
+send movement over the network    
 
 **identidySurfaceOfPointerInteraction()**    
-_is the player clicking on an interactive field or on the back ground?_
+is the player clicking on an interactive field or on the back ground?
 
 **moveScrollablePanel()**    
-_move the ScrollablePanel with the Player - the scrollablePanel cannot be placed in a container_
+move the ScrollablePanel with the Player - the scrollablePanel cannot be placed in a container
 
 **movePlayerContainer()**
 
