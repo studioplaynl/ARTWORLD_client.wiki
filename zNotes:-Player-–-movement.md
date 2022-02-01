@@ -10,20 +10,22 @@ That is why I will take out move with keyboard, because it relies more on updati
 
 Methods in our Player.js class
 
-moveByCursor() - Sets .cursorKeyIsDown to true or false when either one of the keyboard moving keys is down
-movingAnimation() -
-moveByKeyboard() -
-MoveObjectToTarget() - 
-moveBySwiping() -
-moveByTapping() -
-moveByClicking() - 
-sendMovement() - 
+**moveByCursor()** - _Sets .cursorKeyIsDown to true or false when either one of the **keyboard** moving keys is down_
+movingAnimation() - _Plays the appropiate animation according to the movement flag that is set **maybe better with events!**_
+moveByKeyboard() - _moves player with keyboard commands_
+**MoveObjectToTarget()** - _General method to move the player to a goal and detect when it has arrived_
+moveBySwiping() - _move by swiping with mouse or finger_
+moveByTapping() - _move by tapping with finger_
+moveByClicking() - _move by double clicking_
+sendMovement() - _send movement over the network_
 
-identidySurfaceOfPointerInteraction() -
+identidySurfaceOfPointerInteraction() - _is the player clicking on an interactive field or on the back ground?_
 
-moveScrollablePanel()
+moveScrollablePanel() - _move the ScrollablePanel with the Player - the scrollablePanel cannot be placed in a container_
 
-movePlayerContainer() - should we place the player, playerShadow, playerItemsBar in here, set the container to have a physics body do all the movement, the rest will automatically follow the container
+movePlayerContainer() - 
+
+**Should we place the player, playerShadow, playerItemsBar in here, set the container to have a physics body do all the movement, the rest will automatically follow the container. Except the ScrollablePanel can't do it.**
 
 For the onlinePlayer we could place the onlinePlayerItemsbar in the selected onlinePlayer
 
