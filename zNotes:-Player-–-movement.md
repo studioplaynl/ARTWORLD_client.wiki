@@ -27,10 +27,8 @@ General method to move the player to a goal and detect when it has arrived
 move by swiping with mouse or finger   
 
 **moveByTapping()**    
-move by tapping with finger    
-
-**moveByClicking()**    
-move by double clicking    
+move by double tapping with finger or mouse    
+ 
 
 **sendMovement()**    
 send movement over the network    
