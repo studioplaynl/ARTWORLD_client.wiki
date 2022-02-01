@@ -2,10 +2,7 @@ We want to let the user be both able to move their Avatar with both the keyboard
 
 Combining these modes of input proofs to be a bit tricky. Not in the least because moving by clicking proofs the be tricky in itself. Phaser has automatic camera following that can interfere, or tilemap bounds.
 
-
-A few basic things are important:
-1. do we get a consistent world coordinate on click
-2. does the player move to that location
+Links with information:
 
 physics.moveto example: https://phaser.io/examples/v3/view/physics/arcade/move-to
 
@@ -13,10 +10,6 @@ scroll camera example: https://phaser.io/examples/v3/view/camera/scroll-view
 
 World Camera example: https://labs.phaser.io/edit.html?src=src/camera/world%20camera.js&v=3.55.2
 
-Concepts:
-* onscreen debug/ control menu
-* move, zoom camera
-* list of events
 * config parameters for the camera (acceleration, drag, maxSpeed)
 
 Get world point from camera:
