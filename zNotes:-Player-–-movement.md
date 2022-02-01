@@ -3,6 +3,11 @@ We want to let the user be both able to move their Avatar with both the keyboard
 Combining these modes of input proofs to be a bit tricky. Not in the least because moving by clicking proofs the be tricky in itself. Phaser has automatic camera following that can interfere, or tilemap bounds.
 
 ***
+I want to update player movement, and send movement command over the network instead of position updates.
+That is why I will take out move with keyboard, because it relies more on updating x and y, instead of moveTo commands.
+
+
+
 Methods in our Player.js class
 
 moveByCursor() - Sets .cursorKeyIsDown to true or false when either one of the keyboard moving keys is down
