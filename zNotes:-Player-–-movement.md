@@ -15,33 +15,33 @@ _Sets .cursorKeyIsDown to true or false when either one of the **keyboard** movi
 
 
 movingAnimation()    
- - _Plays the appropiate animation according to the movement flag that is set **maybe better with events!**_    
+_Plays the appropiate animation according to the movement flag that is set **maybe better with events!**_    
 
 moveByKeyboard()    
- - _moves player with keyboard commands_    
+_moves player with keyboard commands_    
 
 **MoveObjectToTarget()**    
- - _General method to move the player to a goal and detect when it has arrived_    
+_General method to move the player to a goal and detect when it has arrived_    
 
 moveBySwiping()    
- - _move by swiping with mouse or finger_    
+_move by swiping with mouse or finger_    
 
 moveByTapping()    
- - _move by tapping with finger_    
+_move by tapping with finger_    
 
 moveByClicking()    
- - _move by double clicking_    
+_move by double clicking_    
 
 sendMovement()    
- - _send movement over the network_    
+_send movement over the network_    
 
 identidySurfaceOfPointerInteraction()    
- - _is the player clicking on an interactive field or on the back ground?_
+_is the player clicking on an interactive field or on the back ground?_
 
 moveScrollablePanel()    
- - _move the ScrollablePanel with the Player - the scrollablePanel cannot be placed in a container_
+_move the ScrollablePanel with the Player - the scrollablePanel cannot be placed in a container_
 
-movePlayerContainer() - 
+movePlayerContainer()
 
 **Should we place the player, playerShadow, playerItemsBar in here, set the container to have a physics body do all the movement, the rest will automatically follow the container. Except the ScrollablePanel can't do it.**    
 
