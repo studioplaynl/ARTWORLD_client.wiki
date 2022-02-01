@@ -10,8 +10,9 @@ That is why I will take out move with keyboard, because it relies more on updati
 
 Methods in our Player.js class
 
-**moveByCursor()**    
+**moveByCursor()**
 - _Sets .cursorKeyIsDown to true or false when either one of the **keyboard** moving keys is down_    
+
 
 movingAnimation()    
  - _Plays the appropiate animation according to the movement flag that is set **maybe better with events!**_    
