@@ -1,0 +1,24 @@
+Float on top: 
+Menu item     
+(all DOM Elements)    
+UI Scene: zoom icons    
+
+background: 10, order by creation order
+
+locations: 30-50
+location: start 30
+namePlate: 32
+userIcon: 31
+locationEnterButton: 500 (above the player(s) and playerItemBar(s)
+
+artWorks:100
+likeButton: 101
+
+player: 201    
+playerShadow: 200    
+Same for onlinePlayer    
+
+playerItemsBar: 220 - 300     
+onlinePlayerItemsBar: 301 - 499 (above the playerItemsBar)    
+
+![Depth of elements](https://docs.google.com/drawings/d/e/2PACX-1vQdqTUoZHwcejUIKpwKiJkAO98hrveVLB7yjxAByTCiWKeEeANVkavNBxK-peSR-Z0g8D7CUnUc20Sz/pub?w=680&h=524)
