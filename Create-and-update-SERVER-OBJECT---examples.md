@@ -4,9 +4,20 @@ Queuing for objects (eg addressbook) works like this:
 
 We get back an array of all objects that have addressbook as collection value. For example:
 ```
-0: {collection: 'addressbook', key: 'address_f42eb28f-9f4d-476c-9788-2240bac4cf48', permission_read: 2, permission_write: 1, value: {…}, …}
-1: {collection: 'addressbook', key: 'addressbook_5264dc23-a339-40db-bb84-e0849ded4e68', permi...
+0:
+  0: {collection: 'addressbook', key: 'address_f42eb28f-9f4d-476c-9788-2240bac4cf48', permission_read: 2, permission_write: 1, value: {…}, …}
+  1: {collection: 'addressbook', key: 'addressbook_5264dc23-a339-40db-bb84-e0849ded4e68', permi...
+```
 
+We have an array with an array of objects (because in this case we have multiple addressbooks, most of the time we have only one). Even if there is only one object coming back it will be in the form of:    
+[0][0]    
+
+We can the query the object with dot notation. In the case of retreiving the value:    
+[0][0].value    
+
+The object in detail looks like: 
+
+```
 {
 collection: "addressbook",
 create_time: "2021-12-23T13:20:46Z",
