@@ -1,5 +1,31 @@
+Queuing for objects (eg addressbook) works like this:
+
+    listObjects("addressbook", ManageSession.userProfile.id, 10)
+
+We get back an array of all objects that have addressbook as collection value. For example:
+```
+0: {collection: 'addressbook', key: 'address_f42eb28f-9f4d-476c-9788-2240bac4cf48', permission_read: 2, permission_write: 1, value: {…}, …}
+1: {collection: 'addressbook', key: 'addressbook_5264dc23-a339-40db-bb84-e0849ded4e68', permi...
+
+{
+collection: "addressbook",
+create_time: "2021-12-23T13:20:46Z",
+key: "address_f42eb28f-9f4d-476c-9788-2240bac4cf48",
+permission_read: 2,
+permission_write: 1,
+update_time: "2021-12-23T16:09:10Z",
+user_id: "f42eb28f-9f4d-476c-9788-2240bac4cf48",
+value: {user_id: "5264dc23-a339-40db-bb84-e0849ded4e68", user_name: "user11"},
+version: "99914b932bd37a50b983c5e7c90ae93b"
+}
+```
+
+
 Examples
 
 [Locations OBJECT](https://github.com/studioplaynl/ARTWORLD_client/wiki/Locations-OBJECT)    
 
 [Heart / Like button Object](https://github.com/studioplaynl/ARTWORLD_client/wiki/Heart-or-Like-button)    
+
+
+
