@@ -36,7 +36,7 @@ Examples
 
 [Locations OBJECT](https://github.com/studioplaynl/ARTWORLD_client/wiki/Locations-OBJECT)    
 
-[Heart / Like button Object](https://github.com/studioplaynl/ARTWORLD_client/wiki/Heart-or-Like-button)    
+[Heart / Like button Object](https://github.com/studioplaynl/ARTWORLD_client/wiki/Like%28Heart%29-Button-and-OBJECT/)    
 
 
 
