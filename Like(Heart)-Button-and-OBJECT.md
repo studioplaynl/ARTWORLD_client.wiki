@@ -7,6 +7,31 @@ Are we storing an array of objects on the server? Like this:
 
 { [ {}, {} ] }
 
+If we want to store an array in the value of the object:
+
+collection: "liked"
+create_time: "2022-01-26T12:02:11Z"
+key: "liked_5264dc23-a339-40db-bb84-e0849ded4e68"
+permission_read: 2
+permission_write: 1
+update_time: "2022-02-03T14:11:23Z"
+user_id: "5264dc23-a339-40db-bb84-e0849ded4e68"
+value:
+    arrObj: Array(2)
+[
+          0:
+          {
+          art_key: "drawing/5264dc23-a339-40db-bb84-e0849ded4e68/4_blauwSpotlijster.png",
+          user_id: "5264dc23-a339-40db-bb84-e0849ded4e68"
+           }
+
+          1:
+          {
+          art_key: "drawing/5264dc23-a339-40db-bb84-e0849ded4e68/geelCoral.png",
+          user_id: "5264dc23-a339-40db-bb84-e0849ded4e68"
+           }
+]
+
 
 ### The functionality can be found in the class ArtworkList.js
 
