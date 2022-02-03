@@ -1,8 +1,8 @@
-Queuing for objects (eg addressbook) works like this:
+To retreive objects (eg addressbook) from the server, works like this:
 
     listObjects("addressbook", ManageSession.userProfile.id, 10)
 
-We get back an array of all objects that have addressbook as collection value. For example:
+We get back an array of all objects that have "addressbook" as collection value. For example:
 ```
 0:
   0: {collection: 'addressbook', key: 'address_f42eb28f-9f4d-476c-9788-2240bac4cf48', permission_read: 2, permission_write: 1, value: {…}, …}
