@@ -1,3 +1,13 @@
+###Data structure
+{id: "user_id", art_url: "art_url"}
+
+Are we storing an array of objects on the server? Like this:
+{id: "user_id", art_url: "art_url"}, {id: "user_id", art_url: "art_url"}
+[ {}, {} ]
+
+{ [ {}, {} ] }
+
+
 ### The functionality can be found in the class ArtworkList.js
 
 1. check if it exists on the server
