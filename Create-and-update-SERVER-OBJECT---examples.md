@@ -11,7 +11,8 @@ We get back an array of max 10 (in this case) objects that have "addressbook" as
 
 
 We have an array with an array of objects (because in this case we have multiple addressbooks, most of the time we have only one). Even if there is only one object coming back it will be in the form of:    
-[0][0]    
+    [0][0]    
+The first array is standard, the second array is the array of objects we are looking for.         
 
 We can the query the object with dot notation. In the case of retreiving the value:    
 [0][0].value    
