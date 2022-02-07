@@ -152,13 +152,16 @@ Called with `listImages("drawing", this.location, 100)`
             "key": "1642771303290_limoenWalrus",
             "permission_read": 2,
             "permission_write": 1,
-            "value": {
+            "value":
+               "liked": [ 
+                {
                 "url": "stopmotion/5264dc23-a339-40db-bb84-e0849ded4e68/1_1642771303290_limoenWalrus.png",
                 "json": "stopmotion/5264dc23-a339-40db-bb84-e0849ded4e68/1_1642771303290_limoenWalrus.json",
                 "version": 1,
                 "previewUrl": "https://d3hkghsa3z4n1z.cloudfront.net/fit-in/64x64/stopmotion/5264dc23-a339-40db-bb84-e0849ded4e68/1_1642771303290_limoenWalrus.png?signature=c8c1aba753e01a6f06fd321a5a01a46fc18a483bb618ca1e2478283028a077f8",
                 "displayname": "limoenWalrus1"
             },
+            ],
             "version": "47ef7fee1aeebeeae6bb183aa0728267",
             "user_id": "5264dc23-a339-40db-bb84-e0849ded4e68",
             "create_time": "2022-01-21T13:21:44Z",
