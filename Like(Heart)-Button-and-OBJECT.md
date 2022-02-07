@@ -115,6 +115,7 @@ async createEmptyServerObject(collection) {
     updateObject(type, name, value, pub)
   }
 ```
+### Data structure of liked
 
 If the Liked Object has content, then the Object in inside a one element array. Like so:
 
@@ -141,7 +142,9 @@ If the Liked Object has content, then the Object in inside a one element array. 
 
 url and previewURl is of the latest version, if we want to latest-latest version we would have to query for url and convert that url.
 
-Data of Artwork List, with `listImages("drawing", this.location, 100)`
+### Data of Artwork List
+
+Called with `listImages("drawing", this.location, 100)`
 
 ```
 {
