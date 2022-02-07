@@ -14,18 +14,26 @@ permission_write: 1
 update_time: "2022-02-03T14:11:23Z"
 user_id: "5264dc23-a339-40db-bb84-e0849ded4e68"
 value:
-    liked: 
+    liked: (Array (2))
 [
           0:
           {
-          art_key: "drawing/5264dc23-a339-40db-bb84-e0849ded4e68/4_blauwSpotlijster.png",
-          user_id: "5264dc23-a339-40db-bb84-e0849ded4e68"
-           }
-
+           user_id: "e0849c23-a339-40db-bb84-e0849ded4e68",
+           collection: "drawing",
+           key: "1642771303290_limoenWalrus",
+           version: 1,
+           url: "drawing/5264dc23-a339-40db-bb84-e0849ded4e68/1_1642771303290_limoenWalrus.png",
+           previewURl: "https://d3hkghsa3z4n1z.cloudfront.net/fit-in/64x64/stopmotion/5264dc23-a339-40db-bb84-e0849ded4e68/1_1642771303290_limoenWalrus.png?signature=c8c1aba753e01a6f06fd321a5a01a46fc18a483bb618ca1e2478283028a077f8",
+           },
+     
           1:
           {
-          art_key: "drawing/5264dc23-a339-40db-bb84-e0849ded4e68/geelCoral.png",
-          user_id: "5264dc23-a339-40db-bb84-e0849ded4e68"
+           user_id: "e0849c23-a339-40db-bb84-e0849ded4e68",
+           collection: "drawing",
+           key: "1642771303290_limoenWalrus",
+           version: 1,
+           url: "drawing/5264dc23-a339-40db-bb84-e0849ded4e68/1_1642771303290_limoenWalrus.png",
+           previewURl: "https://d3hkghsa3z4n1z.cloudfront.net/fit-in/64x64/stopmotion/5264dc23-a339-40db-bb84-e0849ded4e68/1_1642771303290_limoenWalrus.png?signature=c8c1aba753e01a6f06fd321a5a01a46fc18a483bb618ca1e2478283028a077f8",
            }
 ]
 ```
