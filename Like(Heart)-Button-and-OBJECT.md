@@ -1,4 +1,4 @@
-###Data structure
+### Data structure    
 {id: "user_id", art_url: "art_url"}
 
 Are we storing an array of objects on the server? Like this:   
