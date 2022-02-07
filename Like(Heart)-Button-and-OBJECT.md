@@ -14,7 +14,7 @@ permission_write: 1
 update_time: "2022-02-03T14:11:23Z"
 user_id: "5264dc23-a339-40db-bb84-e0849ded4e68"
 value:
-    arrObj: Array(2)
+    liked: Array(2)
 [
           0:
           {
