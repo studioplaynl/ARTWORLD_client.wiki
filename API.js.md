@@ -43,6 +43,9 @@ no responds on succes
 
 ```
 
+There is versioning in the storage of media, so that when a user edits their media, the preview url is also updated.    
+For each version there is an AWS url, this mean's we can go back versions (if needed) and we can like versions (if needed).
+
 ## getUploadURL(type, name, filetype,version)
 this function creates a signed upload url for file upload to AWS
 
