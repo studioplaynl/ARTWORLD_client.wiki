@@ -32,9 +32,9 @@ value:
 
 ### The functionality can be found in the class ArtworkList.js
 
-1. check if it exists on the server
-1.b If the Liked object does not exists, create the object
-1.c if the object exists, parse it to local array (ManageSession.allLiked)
+1. check if it exists on the server    
+1.b If the Liked object does not exists, create the object    
+1.c if the object exists, parse it to local array (ManageSession.allLiked)    
 
 We get a server Object with
 
