@@ -4,8 +4,8 @@
 We are storing the object as:   
 ```collectionName.value.collectionName = [ {}, {} ]```    
 
-If we want to store an array in the value of the object:
 
+```
 collection: "liked"
 create_time: "2022-01-26T12:02:11Z"
 key: "liked_5264dc23-a339-40db-bb84-e0849ded4e68"
@@ -28,7 +28,7 @@ value:
           user_id: "5264dc23-a339-40db-bb84-e0849ded4e68"
            }
 ]
-
+```
 
 ### The functionality can be found in the class ArtworkList.js
 
