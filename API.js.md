@@ -90,33 +90,35 @@ updateObject(type, name, value, pub)
 
 ## getAccount(id, avatar)
 ```
+0:[
 {
-“id”: “b9ae6807-1ce1-4b71-a8a3-f5958be4d340”,
-
-
-“username”: “user1”,
-
-
-“avatar_url”: “avatar/b9ae6807-1ce1-4b71-a8a3-f5958be4d340/1.png”,
-
-
-“lang_tag”: “en”,
-
-
-“metadata”: “{\”azc\”: null, \”role\”: \”admin\”}”,
-“online”: true,
-
-
-“create_time”: “2021-08-12T15:08:40Z”,
-
-
-“update_time”: “2021-08-31T13:20:58Z”,
-
-
-“url”: “https://artworldstudioplay.s3.eu-central-1.amazonaws.com/avatar/b9ae6807-1ce1-4b71-a8a3-f5958be4d340/1.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAR7FDNFNP252ENA7M%2F20210903%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=20210903T102804Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=f3b9b09d7fc80094c460c8434da77e41d1dfacdcaa5bd211099b711647f2f1d4”
-
-
+avatar_url: "avatar/f42eb28f-9f4d-476c-9788-2240bac4cf48/current.png",
+create_time: "2021-10-11T11:32:02Z",
+display_name: undefined,
+edge_count: 0,
+facebook_id: undefined,
+gamecenter_id: undefined,
+google_id: undefined,
+id: "f42eb28f-9f4d-476c-9788-2240bac4cf48",
+lang_tag: "en",
+location: undefined,
+metadata:{
+          azc: "Amsterdam",
+          location: "ArtworldAmsterdam",
+          posX: -122.62672,
+          posY: 22.468008,
+          role: "speler",
+          user_id: "",
 }
+online: true,
+steam_id: undefined,
+timezone: undefined,
+update_time: "2022-02-08T13:02:37Z",
+url: "https://artworldstudioplay.s3.eu-central-1.amazonaws.com/avatar/f42eb28f-9f4d-476c-9788-2240bac4cf48/current.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAR7FDNFNP252ENA7M%2F20220208%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=20220208T130243Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=fbf4c90016829b9ad0376fd0b7c96b563a0dfd16d46f0d6289287a444fa8604c",
+username: "user33",
+},
+]
+
 ```
 The url is the actual avatar url, the url is called via getAccount, getUrl, but with a couple of await functions it takes a bit for the url to load via the getAccount function.
 
