@@ -47,7 +47,7 @@ no responds on succes
 ```"permission_read": 1``` the art is hidden    
 ```"permission_read": 2 ``` the art is shown    
 
-The art can be trashed or not, but when trashed the art is set to hidden ```"permission_read": 1```
+The art can be trashed ```value.status: "trash"``` or not trashed ```value.status: ""``` but when trashed the art is set to hidden ```"permission_read": 1```
 
 There is versioning in the storage of media, so that when a user edits their media, the preview url is also updated.    
 For each version there is an AWS url, this mean's we can go back versions (if needed) and we can like versions (if needed).
