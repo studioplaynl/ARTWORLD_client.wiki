@@ -26,11 +26,12 @@ no responds on succes
             "permission_read": 2,
             "permission_write": 1,
             "value": {
-                "url": "stopmotion/5264dc23-a339-40db-bb84-e0849ded4e68/1_1642771303290_limoenWalrus.png",
-                "json": "stopmotion/5264dc23-a339-40db-bb84-e0849ded4e68/1_1642771303290_limoenWalrus.json",
-                "version": 1,
-                "previewUrl": "https://d3hkghsa3z4n1z.cloudfront.net/fit-in/64x64/stopmotion/5264dc23-a339-40db-bb84-e0849ded4e68/1_1642771303290_limoenWalrus.png?signature=c8c1aba753e01a6f06fd321a5a01a46fc18a483bb618ca1e2478283028a077f8",
-                "displayname": "limoenWalrus1"
+                displayname: "zilverOstra",
+                json: "drawing/5264dc23-a339-40db-bb84-e0849ded4e68/0_1644353161584_zilverOstra.json",
+                previewUrl: "https://d3hkghsa3z4n1z.cloudfront.net/fit-in/64x64/drawing/5264dc23-a339-40db-bb84-e0849ded4e68/0_1644353161584_zilverOstra.png?signature=d24f0548bf7578db4c25427365d4a890293696fad731bf752b2c67577ceaa46d",
+                status: "",
+                url: "drawing/5264dc23-a339-40db-bb84-e0849ded4e68/0_1644353161584_zilverOstra.png",
+                version: 0
             },
             "version": "47ef7fee1aeebeeae6bb183aa0728267",
             "user_id": "5264dc23-a339-40db-bb84-e0849ded4e68",
@@ -42,6 +43,11 @@ no responds on succes
 }
 
 ```
+
+```"permission_read": 1``` the art is hidden    
+```"permission_read": 2 ``` the art is shown    
+
+The art can be trashed or not, but when trashed the art is set to hidden ```"permission_read": 1```
 
 There is versioning in the storage of media, so that when a user edits their media, the preview url is also updated.    
 For each version there is an AWS url, this mean's we can go back versions (if needed) and we can like versions (if needed).
