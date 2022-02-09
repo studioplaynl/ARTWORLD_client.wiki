@@ -14,7 +14,7 @@ The key shows properties such as:
 
 this.load.image(key) will put the file in the queue
 
-this.load.start() starts the queque
+this.load.start() starts the queue
 
 ```
 this.load.image('cakewalk');
