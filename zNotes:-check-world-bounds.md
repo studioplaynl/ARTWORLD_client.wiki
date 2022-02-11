@@ -11,7 +11,7 @@
         scene.player.body.checkCollision.right = true
 ```
 
-### To catch a collided object in our case the player (in the scene):
+### To catch the collided object with the world bounds (in the scene):
 
 ```
     this.physics.world.on('worldbounds', (collidingObject) => {
