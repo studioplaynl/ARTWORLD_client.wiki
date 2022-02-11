@@ -1,4 +1,4 @@
-## To enable the player to collide with the world bounds (in Player):
+### To enable the player to collide with the world bounds (in Player):
 
 ```
         scene.player.setCollideWorldBounds(true)
@@ -11,7 +11,7 @@
         scene.player.body.checkCollision.right = true
 ```
 
-## To catch a collided object in our case the player (in the scene):
+### To catch a collided object in our case the player (in the scene):
 
 ```
     this.physics.world.on('worldbounds', (collidingObject) => {
