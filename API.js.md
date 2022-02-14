@@ -256,3 +256,10 @@ if(await validate(email,"email")){
 // run if invalid
 )
 ```
+
+
+# setLoader(state)
+
+`setLoader(true)` sets loading screen on
+
+`setLoader(false)` sets loading screen off
