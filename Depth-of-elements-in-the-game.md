@@ -11,8 +11,8 @@ namePlate: 32
 userIcon: 31
 locationEnterButton: 500 (above the player(s) and playerItemBar(s)
 
-artWorks:100
-likeButton: 101
+artWorks and likeButton: 100 (they are in the same container)
+
 
 player: 201    
 playerShadow: 200    
