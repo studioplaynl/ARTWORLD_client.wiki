@@ -17,7 +17,7 @@ spinner: 199
 
 player: 201    
 playerShadow: 200    
-Same for onlinePlayer    
+onlinePlayer: 200
 
 playerItemsBar: 220 - 300     
 onlinePlayerItemsBar: 301 - 499 (above the playerItemsBar)    
