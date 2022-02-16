@@ -13,6 +13,7 @@ locationEnterButton: 500 (above the player(s) and playerItemBar(s)
 
 artWorks and likeButton: 100 (they are in the same container)
 
+spinner: 199
 
 player: 201    
 playerShadow: 200    
