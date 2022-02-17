@@ -19,6 +19,8 @@ player: 201
 playerShadow: 200    
 onlinePlayer: 200
 
+movementDetectLayer: 219
+
 playerItemsBar: 220 - 300     
 onlinePlayerItemsBar: 301 - 499 (above the playerItemsBar)    
 
