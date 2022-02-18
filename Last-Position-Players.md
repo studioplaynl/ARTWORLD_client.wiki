@@ -14,4 +14,5 @@ But then for the onLinePlayers we would have to get their position without them 
 So now we implement position as follows:
 
 1. we place player in fixed positions
+2. we filter the placement based on known position and location
 
