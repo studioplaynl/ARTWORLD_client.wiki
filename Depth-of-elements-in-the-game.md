@@ -6,16 +6,11 @@ UI Scene: zoom icons
 background: 10, order by creation order
 
 locations: 30-50
-
-location: 30
-
-namePlate: 31
-
-userIcon: 31
-
-locationDescription: 32
-
-locationEnterButton: 500 (above the player(s) and playerItemBar(s)
+> location: 30
+> namePlate: 31
+> userIcon: 31
+> locationDescription: 32
+> locationEnterButton: 500 (above the player(s) and playerItemBar(s)
 
 artWorks and likeButton: 100 (they are in the same container)
 
