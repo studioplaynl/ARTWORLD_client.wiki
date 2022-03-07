@@ -124,8 +124,32 @@ const (
 
 ```
 
-AWS image converter:
-https://docs.aws.amazon.com/solutions/latest/serverless-image-handler/deployment.html
+## AWS image converter:
+this is needed for converting images to the correct sizes incl. caching
 
+to setup:
+
+https://docs.aws.amazon.com/solutions/latest/serverless-image-handler/deployment.html
+  - press launch solution 
+  - choose correct location in top right!
+  - choose following settings:
+AutoWebP	No	-
+CorsEnabled	Yes	-
+CorsOrigin	https://yourwebsite.com	-
+DeployDemoUI	No	-
+EnableDefaultFallbackImage	No	-
+EnableSignature	Yes	-
+FallbackImageS3Bucket	-	-
+FallbackImageS3Key	-	-
+LogRetentionPeriod	1	-
+SecretsManagerKey	your secret key	-
+SecretsManagerSecret	your secret secret	-
+SourceBuckets	artworldstudioplay	- 
+
+
+to create a secret go to: secretsmanager
+https://eu-central-1.console.aws.amazon.com/secretsmanager/home?region=eu-central-1#!/listSecrets/
+- other type of secret
+- fill in key and value
 
 ## troubleshoot
