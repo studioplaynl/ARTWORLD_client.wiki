@@ -81,6 +81,27 @@ sudo docker save artworld_postgres | gzip | ssh root@185.193.67.152 'gunzip | do
   - encryption: disabled
   - advanced settings: disabled
 
+cors settings:
+```
+[
+    {
+        "AllowedHeaders": [
+            "*"
+        ],
+        "AllowedMethods": [
+            "PUT",
+            "HEAD",
+            "GET"
+        ],
+        "AllowedOrigins": [
+            "https://yourdomain.com"
+        ],
+        "ExposeHeaders": []
+    }
+]
+
+```
+
 - create access key:
  - click right top username > security credentials
  - create user(permission: AWSS3FullAcces)
