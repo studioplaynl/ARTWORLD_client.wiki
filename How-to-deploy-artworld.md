@@ -71,6 +71,36 @@ sudo docker save artworld_postgres | gzip | ssh root@185.193.67.152 'gunzip | do
 
 ```
 
+# Amazon AWS
 
+- Create a S3 bucket in Amazon AWS for storage of files.
+  - object ownership: ACLs disabled
+  - block public acces: block all
+  - bucket versioning: disabled
+  - tag: none
+  - encryption: disabled
+  - advanced settings: disabled
+
+- create access key:
+ - click right top username > security credentials
+ - create user(permission: AWSS3FullAcces)
+ - create in the nakama server folder the file named "credentials"
+
+```
+[default] 
+aws_access_key_id = "youracceskeyid"
+aws_secret_access_key = "youracceskey"
+
+```
+
+- update main.go
+
+```
+const (
+	AWS_S3_REGION = "your region"
+	AWS_S3_BUCKET = "your bucket"
+)
+
+```
 
 ## troubleshoot
