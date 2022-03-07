@@ -9,7 +9,7 @@
 # startup
 
 `
-sudo apt-get install docker docker-compose nginx golang certbot
+sudo apt-get install docker docker-compose nginx golang certbot node npm unzip
 `
 
 
