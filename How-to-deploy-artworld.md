@@ -74,7 +74,7 @@ sudo docker save artworld_postgres | gzip | ssh root@185.193.67.152 'gunzip | do
 # Amazon AWS
 
 - Create a S3 bucket in Amazon AWS for storage of files.
-  - object ownership: ACLs disabled
+  - object ownership: ACLs enabled(object writer)
   - block public acces: block all
   - bucket versioning: disabled
   - tag: none
