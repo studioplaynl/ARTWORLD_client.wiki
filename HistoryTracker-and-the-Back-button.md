@@ -1,3 +1,5 @@
+![history logic](https://docs.google.com/drawings/d/e/2PACX-1vSp94FnzJr56g2QdXuA6BkYXqjLL9HUUw3u64vsTYvJHTeQ7DJivHPp0D6ZqZ5WNcG-fvqMrkAKNjgc/pub?w=1440&h=1080)
+
 ## Locations and Homes
 There are two types of scenes that players can enter: locations and homes. In cases when it is a location, _this.location_ contains the scene name, while for a home, it contains the home's unique ID.
 
