@@ -1,5 +1,7 @@
 ## LoaderPlugin
 
+Good info: [https://rexrainbow.github.io/phaser3-rex-notes/docs/site/loader/](https://rexrainbow.github.io/phaser3-rex-notes/docs/site/loader/)
+
 When queue has loaded and completed, it can be found through the key of the event listener:
 
     this.load.once("complete", (key) => {})
