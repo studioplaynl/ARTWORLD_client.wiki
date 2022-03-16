@@ -6,7 +6,7 @@ scene.load.image(homeImageKey, rec)
                         this.createHome(element, index, homeImageKey, scene)
                     }, this)
                     .on(`loaderror`, (offendingFile) => { this.resolveLoadError(element, index, homeImageKey, offendingFile, scene) }, this)
-                scene.load.start() // start loading the image in memory
+                scene.load.start()
 ```
 But the .on('loaderror) callback is for the whole scene, so it is difficult to create a callback specific for a method.
 
