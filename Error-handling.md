@@ -1,12 +1,19 @@
-Errors are all handled by the error handler, that can be called by throwing an error as following:
+We are using this:    
 ```
-if(codeworks){
+scene.load.image(homeImageKey, rec)
+                    .on(`filecomplete-image-${homeImageKey}`, (homeImageKey) => {
+                        //create the home
+                        this.createHome(element, index, homeImageKey, scene)
+                    }, this)
+                    .on(`loaderror`, (offendingFile) => { this.resolveLoadError(element, index, homeImageKey, offendingFile, scene) }, this)
+                scene.load.start() // start loading the image in memory
+```
+But the .on('loaderror) callback is for the whole scene, so it is difficult to create a callback specific for a method.
 
-} else{
-  //code broken
- throw "explain error here"
-}
-```
+On way to do it maybe is to only add to the queue when a method is finished. So to use to load queue per loading method/ sequence...
+
+***
+
 
 Async loader plugin:   
 [https://pablo.gg/en/blog/games/how-to-load-assets-asynchronously-with-phaser-3/](https://pablo.gg/en/blog/games/how-to-load-assets-asynchronously-with-phaser-3/)
