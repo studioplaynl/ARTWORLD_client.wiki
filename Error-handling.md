@@ -10,3 +10,20 @@ if(codeworks){
 
 Async loader plugin:   
 [https://pablo.gg/en/blog/games/how-to-load-assets-asynchronously-with-phaser-3/](https://pablo.gg/en/blog/games/how-to-load-assets-asynchronously-with-phaser-3/)
+
+
+***
+```
+async create() {
+
+  const asyncLoader = loaderPlugin => {
+    return new Promise(resolve => {
+      loaderPlugin.on('filecomplete', () => resolve()).on('loaderror', () => resolve())
+      loaderPlugin.start()
+    })
+  }
+
+  await asyncLoader(this.load.audio('song', ['assets/sounds/0781.ogg']))
+  this.sound.add('song').play()
+}
+```
