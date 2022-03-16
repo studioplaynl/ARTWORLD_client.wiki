@@ -13,6 +13,9 @@ Async loader plugin:
 
 
 ***
+Maybe a useful methode:    
+[https://phaser.discourse.group/t/loading-audio/1306/4](https://phaser.discourse.group/t/loading-audio/1306/4)
+
 ```
 async create() {
 
