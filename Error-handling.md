@@ -7,3 +7,6 @@ if(codeworks){
  throw "explain error here"
 }
 ```
+
+Async loader plugin:   
+[https://pablo.gg/en/blog/games/how-to-load-assets-asynchronously-with-phaser-3/](https://pablo.gg/en/blog/games/how-to-load-assets-asynchronously-with-phaser-3/)
