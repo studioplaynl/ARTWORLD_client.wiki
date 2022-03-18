@@ -15,4 +15,5 @@ So now we implement position as follows:
 
 1. we place player in fixed positions
 2. we filter the placement based on known position and location
+3. the last position is kept in HistoryTracker, when going back the player is also put in the last known position of that location
 
