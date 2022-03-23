@@ -18,12 +18,12 @@ What you can do is create the object to suit the highest DPR you are supporting,
 
 To do this, first you need to figure out what this scaleRatio is. Create a new globally stored variable with the following code:
 ```
-scaleRatio = window.devicePixelRatio / 3;
+scaleRatio = window.devicePixelRatio / 3
 ```
 
 and now whenever you add a new asset to the game, call the following method to scale it appropriately:
 ```
-myAsset.scale.setTo(scaleRatio, scaleRatio);
+myAsset.scale.setTo(scaleRatio, scaleRatio)
 ```
 Now your asset will scale appropriately no matter what device your game is loaded on.
 
