@@ -1,10 +1,10 @@
 subscribe to the event:    
 `this.events.on('gameEditMode', this.gameEditModeSign, this)`
 
-send the event with arguments:
+send the event with arguments:    
 `scene.events.emit('gameEditMode', 'off')`
 
-callBack function with arguments:
+callBack function with arguments:    
 `gameEditModeSign(arg) {`
    `console.log("gameEditMode received", arg)`
 `}`
