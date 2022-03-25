@@ -4,7 +4,7 @@ subscribe to the event:
 send the event with arguments:    
 `scene.events.emit('gameEditMode', 'off')`
 
-callBack function with arguments:    
+callbackFunction with arguments:    
 `gameEditModeSign(arg) {`
    `console.log("gameEditMode received", arg)`
 `}`
