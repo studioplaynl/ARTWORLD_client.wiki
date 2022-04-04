@@ -27,4 +27,23 @@ version: "0579e989a16f3e228a10d49d13dc3da6"
 
 In Phaser we get a global download error event, so we are handling that in a special way:
 
+```
+  await convertImage(url, "128", "png")
+            .then((rec) => {
+                //console.log("rec", rec)
+                // load all the images to phaser
+                scene.load.image(homeImageKey, rec)
+                    .on(`filecomplete-image-${homeImageKey}`, (homeImageKey) => {
+                        //delete from this.resolveErrorObjectArray
+                        this.resolveErrorObjectArray = this.resolveErrorObjectArray.filter((obj) => obj.imageKey !== homeImageKey)
+                       // console.log("this.resolveErrorObjectArray", this.resolveErrorObjectArray)
+                        //create the home
+                        this.createHome(element, index, homeImageKey, scene)
+                    }, this)
 
+**                // put the file in the loadErrorCache, in case it doesn't load, it get's removed when it is loaded successfully**
+                **this.resolveErrorObjectArray.push({ loadFunction: "getHomeImage", element: element, index: index, imageKey: homeImageKey, scene: scene })**
+
+                scene.load.start() // start loading the image in memory
+            })
+```
