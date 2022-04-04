@@ -47,3 +47,49 @@ In Phaser we get a global download error event, so we are handling that in a spe
                 scene.load.start() // start loading the image in memory
             })
 ```
+
+We push the element we want to download into a global resolveErrorObjectArray with all the relevant information:    
+1. the element (object)
+2. the index of the array it is being handled in 
+3. the imageKey that is already generated in the context
+4. the scene it is being used in
+5. the loadFunction
+
+The loadFunction we use in the error handling function to inject the image in the right array and function to that the image is put in the right place:
+
+```
+resolveLoadError(offendingFile) {
+        // element, index, homeImageKey, offendingFile, scene
+        this.resolveErrorObjectArray //all loading images
+
+        let resolveErrorObject = this.resolveErrorObjectArray.find(o => o.imageKey == offendingFile.key)
+
+        let loadFunction = resolveErrorObject.loadFunction
+        let element = resolveErrorObject.element
+        let index = resolveErrorObject.index
+        let imageKey = offendingFile.key
+        let scene = resolveErrorObject.scene
+
+       // console.log("element, index, homeImageKey, offendingFile, scene", element, index, imageKey, scene)
+        switch (loadFunction) {
+            case ("getHomeImage"):
+                console.log("load offendingFile again", imageKey)
+
+                scene.load.image(imageKey, './assets/ball_grey.png')
+                    .on(`filecomplete-image-${imageKey}`, (imageKey) => {
+                        //delete from this.resolveErrorObjectArray
+                        this.resolveErrorObjectArray = this.resolveErrorObjectArray.filter((obj) => obj.imageKey !== imageKey)
+                        console.log("this.resolveErrorObjectArray", this.resolveErrorObjectArray)
+
+                        //create the home
+                        this.createHome(element, index, imageKey, scene);
+                    }, this)
+                scene.load.start()
+                break
+
+            default:
+                console.log("please state fom which function the loaderror occured!")
+        }
+    }
+```
+
