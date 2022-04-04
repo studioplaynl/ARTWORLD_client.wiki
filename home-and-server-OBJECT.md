@@ -17,10 +17,11 @@ value:
 version: "0579e989a16f3e228a10d49d13dc3da6"
 ```
 
-1. Get array of home objects
-2. filter by key = location (eg Amsterdam)
+1. Get array of home objects => create home array **scene.homes** //  **scene.homesRepresented = []**
+2. filter by key = location (eg Amsterdam) => **scene.homes**
 3. A download the images
 3. B if image can't be downloaded, use a placeholder (should we also send a noticifation to admin?)
+4. create the home in an array **scene.homesRepresented** and in the scene with the image key, and posX posY from scene.homes, with the class **GenerateLocation**
 
 ***
 
