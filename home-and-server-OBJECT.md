@@ -41,8 +41,8 @@ In Phaser we get a global download error event, so we are handling that in a spe
                         this.createHome(element, index, homeImageKey, scene)
                     }, this)
 
-**                // put the file in the loadErrorCache, in case it doesn't load, it get's removed when it is loaded successfully**
-                **this.resolveErrorObjectArray.push({ loadFunction: "getHomeImage", element: element, index: index, imageKey: homeImageKey, scene: scene })**
+                // put the file in the loadErrorCache, in case it doesn't load, it get's removed when it is loaded successfully
+                this.resolveErrorObjectArray.push({ loadFunction: "getHomeImage", element: element, index: index, imageKey: homeImageKey, scene: scene })
 
                 scene.load.start() // start loading the image in memory
             })
