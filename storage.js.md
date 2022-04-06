@@ -5,4 +5,4 @@ Storage.js is there to create a bridge between local storage(svelte sessions and
 
 # Likes
 
-# Address book
+# Addressbook
