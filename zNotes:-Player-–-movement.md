@@ -21,9 +21,9 @@ moves player with keyboard commands
 **MoveObjectToTarget()**    
 General method to move the player to a goal and detect when it has arrived     
    
-    this.updatePositionHistory(scene) // update the url and historyTracker    
+this.updatePositionHistory(scene) // update the url and historyTracker    
 
-    ManageSession.sendMoveMessage(scene, target.x, target.y, "moveTo") //set movement over network    
+ManageSession.sendMoveMessage(scene, target.x, target.y, "moveTo") //set movement over network    
 
 **checkIfPlayerReachedMoveGoal**    
 stops the player when it reached the goal (with a tolerance that is speed dependent)   
