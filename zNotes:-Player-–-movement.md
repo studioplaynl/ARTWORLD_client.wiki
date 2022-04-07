@@ -1,14 +1,12 @@
-We want to let the user be both able to move their Avatar with both the keyboard or by clicking with the mouse or by touch on a screen.
+Sending the movement over the network is now optimized: we send a moveTo command. With double tapping and swiping this is straight foreward: the player moves to a target. With keyboard moving this is not that obvious so keyboardmoving is not enabled at the moment.
 
-Combining these modes of input proofs to be a bit tricky. Not in the least because moving by clicking proofs the be tricky in itself. Phaser has automatic camera following that can interfere, or tilemap bounds.
+Because we don't want to move when we are painting on a Graffitiwall, we added a graphic in the background that detects mousePresses, everything that should disable playerMovement is above that layer.
+
+This layer sets ManageSession.playerMove to true
 
 ***
-I want to update player movement, and send movement command over the network instead of position updates.
-That is why I will take out move with keyboard, because it relies more on updating x and y, instead of moveTo commands.
 
-
-
-Methods in our Player.js class
+Methods in our Move.js class
 
 **moveByCursor()**    
 Sets .cursorKeyIsDown to true or false when either one of the **keyboard** moving keys is down    
@@ -21,7 +19,20 @@ Plays the appropiate animation according to the movement flag that is set **mayb
 moves player with keyboard commands    
 
 **MoveObjectToTarget()**    
-General method to move the player to a goal and detect when it has arrived    
+General method to move the player to a goal and detect when it has arrived     
+   
+    this.updatePositionHistory(scene) // update the url and historyTracker    
+
+    ManageSession.sendMoveMessage(scene, target.x, target.y, "moveTo") //set movement over network    
+
+**checkIfPlayerReachedMoveGoal**    
+stops the player when it reached the goal (with a tolerance that is speed dependent)   
+stops the player animation when the player reached    
+also shaked the camera when the player reaches the end of the world   
+
+**updatePositionHistory**    
+update the url when the player moved    
+update the position in the history tracker aswell    
 
 **moveBySwiping()**    
 move by swiping with mouse or finger   
@@ -32,20 +43,6 @@ move by double tapping with finger or mouse
 
 **sendMovement()**    
 send movement over the network    
-
-**identidySurfaceOfPointerInteraction()**    
-is the player clicking on an interactive field or on the back ground?
-
-**moveScrollablePanel()**    
-move the ScrollablePanel with the Player - the scrollablePanel cannot be placed in a container
-
-**movePlayerContainer()**
-
-Should we place the player, playerShadow, playerItemsBar in here, set the container to have a physics body do all the movement, the rest will automatically follow the container. Except the ScrollablePanel can't do it.   
-
-For the onlinePlayer we could place the onlinePlayerItemsbar in the selected onlinePlayer
-
-
 
 
 ***
