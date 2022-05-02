@@ -14,10 +14,11 @@ version: "247e6735883b9170eed471dd411095cb"
 }
 ```
 
-```key``` has the format ```addressbook_userid```    
-```value``` is an object with array of objects, so the structure becomes ```value.addressbook``` is the array of objects
-
-The data inside the ```value.addressbook``` are objects in the form of ```{user_id: "23424242erfgd34354242"}```
+value of the addressbook objects:    
+```
+user_id: "b9ae6807-1ce1-4b71-a8a3-f5958be4d340"
+user_name: "user1"
+```
 
 
 ***
