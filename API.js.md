@@ -14,43 +14,6 @@ this function:
 no responds on succes
 
 
-## listImages(type, user, limit)
-
-### respons
-```
-{
-    "objects": [
-        {
-            "collection": "stopmotion",
-            "key": "1642771303290_limoenWalrus",
-            "permission_read": 2,
-            "permission_write": 1,
-            "value": {
-                displayname: "zilverOstra",
-                json: "drawing/5264dc23-a339-40db-bb84-e0849ded4e68/0_1644353161584_zilverOstra.json",
-                previewUrl: "https://d3hkghsa3z4n1z.cloudfront.net/fit-in/64x64/drawing/5264dc23-a339-40db-bb84-e0849ded4e68/0_1644353161584_zilverOstra.png?signature=d24f0548bf7578db4c25427365d4a890293696fad731bf752b2c67577ceaa46d",
-                status: "",
-                url: "drawing/5264dc23-a339-40db-bb84-e0849ded4e68/0_1644353161584_zilverOstra.png",
-                version: 0
-            },
-            "version": "47ef7fee1aeebeeae6bb183aa0728267",
-            "user_id": "5264dc23-a339-40db-bb84-e0849ded4e68",
-            "create_time": "2022-01-21T13:21:44Z",
-            "update_time": "2022-01-21T13:23:01Z",
-            "url": "stopmotion/5264dc23-a339-40db-bb84-e0849ded4e68/1_1642771303290_limoenWalrus"
-        }
-    ]
-}
-
-```
-
-```"permission_read": 1``` the art is hidden    
-```"permission_read": 2 ``` the art is shown    
-
-The art can be trashed ```value.status: "trash"``` or not trashed ```value.status: ""``` but when trashed the art is set to hidden ```"permission_read": 1```
-
-There is versioning in the storage of media, so that when a user edits their media, the preview url is also updated.    
-For each version there is an AWS url, this mean's we can go back versions (if needed) and we can like versions (if needed).
 
 ## getUploadURL(type, name, filetype,version)
 this function creates a signed upload url for file upload to AWS
@@ -146,10 +109,8 @@ pub: permission_read (pub)
 
 updateObject("location", name, value, true)
 
-## Query all types
-`function listObjects(type, userID, limit, page)`
 
-Example:
+## listObjects(type, userID, limit, page)
 
 type = "location"
 
@@ -159,7 +120,6 @@ limit = how many you want to get(standard 100)
 
 page = index of limit(if limit = 100, index 0 = 1 - 100, index 1 = 101 -200, index 2 = 202 - 300 etc...)
 
-## listObjects(type, userID, limit, page)
 
 ### examples 
 _getting a users home object_
