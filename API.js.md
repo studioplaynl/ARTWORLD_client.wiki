@@ -159,7 +159,7 @@ limit = how many you want to get(standard 100)
 
 page = index of limit(if limit = 100, index 0 = 1 - 100, index 1 = 101 -200, index 2 = 202 - 300 etc...)
 
-## listObjects(type, userID, limit)
+## listObjects(type, userID, limit, page)
 
 ### examples 
 _getting a users home object_
