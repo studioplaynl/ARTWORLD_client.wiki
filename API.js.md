@@ -209,7 +209,7 @@ This is a replacement for getAvatar()
 if needed more filters can be added in the future, see:
 https://docs.aws.amazon.com/solutions/latest/serverless-image-handler/thumbor-filters.html
 
-`listAllObjects(type)`
+`listAllObjects(type) ADMINONLY`
 type is bijvoorbeeld drawing, location, world enz...
 is verplicht, als respons krijg je:
 
