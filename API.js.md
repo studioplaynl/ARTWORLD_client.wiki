@@ -147,7 +147,7 @@ pub: permission_read (pub)
 updateObject("location", name, value, true)
 
 ## Query all types
-`function listObjects(type, userID, limit)`
+`function listObjects(type, userID, limit, page)`
 
 Example:
 
@@ -156,6 +156,8 @@ type = "location"
 userID = per user, null to get all users
 
 limit = how many you want to get(standard 100)
+
+page = index of limit(if limit = 100, index 0 = 1 - 100, index 1 = 101 -200, index 2 = 202 - 300 etc...)
 
 ## listObjects(type, userID, limit)
 
