@@ -225,3 +225,34 @@ if(await validate(email,"email")){
 `setLoader(true)` sets loading screen on
 
 `setLoader(false)` sets loading screen off
+
+
+
+# getAllHouses(location,user_id)
+Gives you all the houses objects within the location, optionally add a user_id
+example result:
+```
+
+[
+  {
+    "read": 2,
+    "artworks": {
+      "stopmotion": 1,
+      "drawing": 3
+    },
+    "username": "user6",
+    "key": "Amsterdam",
+    "collection": "home",
+    "update_time": "2022-08-08T15:17:06.817697+02:00",
+    "permission_read": 2,
+    "value": {
+      "username": "user6",
+      "url": "home/fcbcc269-a109-4a4b-a570-5ccafc5308d8/5_current.png",
+      "posX": -904.9999877562127,
+      "posY": 72.49999139457941,
+      "version": 5
+    },
+    "user_id": "fcbcc269-a109-4a4b-a570-5ccafc5308d8"
+  },
+
+```
