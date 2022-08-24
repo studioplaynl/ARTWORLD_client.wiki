@@ -1,8 +1,8 @@
 ## uploadImage(name, type, json, img, status,version, displayName)
 this function: 
 - gets upload URL for json and png
-- uupload blobs to aws
-- send and object to nakama containing:
+- uploads blobs to aws
+- send an object to nakama containing:
 ```
 {
   "url": "drawing/5264dc23-a339-40db-bb84-e0849ded4e68/4_blauwSpotlijster.png",
