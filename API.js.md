@@ -11,7 +11,7 @@ this function:
   "displayname": "blauwSpotlijster"
 }
 ```
-no responds on succes
+no response on succes
 
 
 
@@ -169,7 +169,7 @@ This is a replacement for getAvatar()
 if needed more filters can be added in the future, see:
 https://docs.aws.amazon.com/solutions/latest/serverless-image-handler/thumbor-filters.html
 
-`listAllObjects(type, id, limit, cursor)`
+## listAllObjects(type, id, limit, cursor)
 type is bijvoorbeeld drawing, location, world enz...
 id is userID(mag undefined zijn, maar geen null of "")
 limit is aantal objecten wat je wilt ontvangen
