@@ -197,6 +197,8 @@ value:
 
 ```
 
+```update_time: "2023-01-20T16:55:15.02286+01:00"``` of the last object is used as the cursor to get the next page of objects.
+
 ## validate(string,type,input)
 
 ### types
