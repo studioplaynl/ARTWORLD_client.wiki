@@ -170,20 +170,27 @@ if needed more filters can be added in the future, see:
 https://docs.aws.amazon.com/solutions/latest/serverless-image-handler/thumbor-filters.html
 
 ## listAllObjects(type, id, limit, cursor)
-type is eg drawing, location, etc ...    
-id is userID(or ```undefined```, but not ```null``` or ```""```)    
-limit is aantal objecten wat je wilt ontvangen    
-cursor is bij start undefined, bij volgende pagina objects[limit - 1].update_time    
-als respons krijg je:    
+```type``` is eg drawing, location, etc ...    
+```id``` is userID(or ```undefined```, but not ```null``` or ```""```)    
+```limit``` is the max number of objects you want to receive (either by page or in total)    
+```cursor``` is on the first call ```undefined```` (just empty), when supplied, it defines the next page of limit-number of objects. The cursor is the last objects update time, so: objects[limit - 1].update_time    
+
 
 ```
 [
 {
-  "value": "{\"posX\": 123, \"posY\": 123}",
-  "username": "user12",
-  "user_id": "ac943677-b181-4113-98ec-6586fe2ab9cb",
-  "key": "testhuisje",
-  "collection": "home"
+collection: "drawing"
+downloaded: true
+key: "2023-01-02T21_50_42_GeelAvoceta"
+permission_read: 1
+read: 1
+update_time: "2023-01-20T16:55:15.02286+01:00"
+user_id: "f011a5dc-901a-42c0-9589-587b389d1e3e"
+username: "user11"
+value: 
+      displayname: "bloem"
+      url: "drawing/f011a5dc-901a-42c0-9589-587b389d1e3e/0_2023-01-02T21_50_42_GeelAvoceta.png"
+      version: "0"
 },
 .....
 ]
