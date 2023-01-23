@@ -170,8 +170,8 @@ if needed more filters can be added in the future, see:
 https://docs.aws.amazon.com/solutions/latest/serverless-image-handler/thumbor-filters.html
 
 ## listAllObjects(type, id, limit, cursor)
-type is bijvoorbeeld drawing, location, world enz...    
-id is userID(mag undefined zijn, maar geen null of "")    
+type is eg drawing, location, etc ...    
+id is userID(or ```undefined```, but not ```null``` or ```""```)    
 limit is aantal objecten wat je wilt ontvangen    
 cursor is bij start undefined, bij volgende pagina objects[limit - 1].update_time    
 als respons krijg je:    
