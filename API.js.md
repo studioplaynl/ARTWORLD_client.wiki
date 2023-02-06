@@ -175,6 +175,7 @@ https://docs.aws.amazon.com/solutions/latest/serverless-image-handler/thumbor-fi
 ```limit``` is the max number of objects you want to receive (either by page or in total)    
 ```cursor``` is on the first call ```undefined```` (just empty), when supplied, it defines the next page of limit-number of objects. The cursor is the last objects update time, so: objects[limit - 1].update_time    
 
+Results come back within .objects array:    
 
 ```
 [
