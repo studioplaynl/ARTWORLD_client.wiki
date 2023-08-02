@@ -1,28 +1,28 @@
 to create the best looking, smallest png files with transparency:
 
-[5. Using the Trimage GUI Tool](https://www.digitalocean.com/community/tutorials/reduce-file-size-of-images-linux#5-using-the-trimage-gui-tool)
-The trimage GUI Tool is a basic drag and drop software. The added files are automatically compressed to the possible lossless file size.
+1. pngcrush
 
-The installation is similar to the previous methods.
+pngcrush is a PNG (Portable Network Graphics) file optimizer. It reduces the file size of the image by passing it through various compression methods and filters.
 
-sudo apt install trimage
-After the installation is complete, we can access it by searching “trimage” on the system. The trimage window looks like the following image:
+Debian/Ubuntu users can run the following command for installation.
 
-Reduce Image Size Trimage
-Reducing image size using ‘trimage’
-The supported columns are:
+sudo apt get install pngcrush
+Users of other Linux distributions can install it using their standard installation commands followed by pngcrush.
 
-Name of the file
-Size of the original image
-Size of the converted image
-Percentage of compression
-The tool overwrites the original image. The compression is minimal due to the fact that the compression is lossless.
+After the installation is done, we can reduce the size of PNG file by running:
 
-Quite good compression on the first run, but takes quite some time before it is finished.
+pngcrush -brute <INPUT_FILE> <OUTPUT_FILE>
+Reduce Image Size Pngcrush
+Reducing PNG file size
+The '-brute' option takes the file through 114 filter/compression methods. The extended process consumes few seconds. Instead of applying the brute force approach, users can select filters, levels and strategies for optimization.
 
-Average reduction in size: 16%
+The types of filters and other properties can be learnt through the manual pages - man pngcrush.
 
-After that reduce color with pngquant:
+-d <output dir>
+
+Average reduction in size: 18%
+
+2. After that reduce color with pngquant:
 pngquant 64 --force  --skip-if-larger  *.png
 
 Average reduction in size: 68.25%
