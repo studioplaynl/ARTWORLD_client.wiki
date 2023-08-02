@@ -27,3 +27,7 @@ pngquant 64 --force  --skip-if-larger  *.png
 
 Average reduction in size: 68.25%
 
+Total reduction: 70.67%
+
+
+
