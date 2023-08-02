@@ -7,7 +7,7 @@ pngquant 64 --force  --skip-if-larger  *.png
 Total reduction: 70.67%
 
 
-2-step
+2-step [No difference to 1-step, but documented...]
 1. pngcrush
 
 pngcrush is a PNG (Portable Network Graphics) file optimizer. It reduces the file size of the image by passing it through various compression methods and filters.
