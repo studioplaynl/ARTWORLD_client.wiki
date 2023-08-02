@@ -18,7 +18,7 @@ The '-brute' option takes the file through 114 filter/compression methods. The e
 
 The types of filters and other properties can be learnt through the manual pages - man pngcrush.
 
--d <output dir>
+-d [output dir]
 
 Average reduction in size: 18%
 
